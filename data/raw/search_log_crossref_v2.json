@@ -1,0 +1,126 @@
+{
+ "run_utc": "2026-12-11T04:12:21.980581+00:00",
+ "queries": [
+  {
+   "query.title": "large language model government",
+   "n": 400
+  },
+  {
+   "query.title": "large language model public sector",
+   "n": 400
+  },
+  {
+   "query.title": "large language model public administration",
+   "n": 400
+  },
+  {
+   "query.title": "large language model e-government",
+   "n": 400
+  },
+  {
+   "query.title": "large language model public service",
+   "n": 400
+  },
+  {
+   "query.title": "large language models government",
+   "n": 400
+  },
+  {
+   "query.title": "large language models public sector",
+   "n": 400
+  },
+  {
+   "query.title": "large language models public administration",
+   "n": 400
+  },
+  {
+   "query.title": "large language models e-government",
+   "n": 400
+  },
+  {
+   "query.title": "large language models public service",
+   "n": 400
+  },
+  {
+   "query.title": "generative AI government",
+   "n": 400
+  },
+  {
+   "query.title": "generative AI public sector",
+   "n": 400
+  },
+  {
+   "query.title": "generative AI public administration",
+   "n": 400
+  },
+  {
+   "query.title": "generative AI e-government",
+   "n": 400
+  },
+  {
+   "query.title": "generative AI public service",
+   "n": 400
+  },
+  {
+   "query.title": "generative artificial intelligence government",
+   "n": 400
+  },
+  {
+   "query.title": "generative artificial intelligence public sector",
+   "n": 400
+  },
+  {
+   "query.title": "generative artificial intelligence public administration",
+   "n": 400
+  },
+  {
+   "query.title": "generative artificial intelligence e-government",
+   "n": 400
+  },
+  {
+   "query.title": "generative artificial intelligence public service",
+   "n": 400
+  },
+  {
+   "query.title": "ChatGPT government",
+   "n": 400
+  },
+  {
+   "query.title": "ChatGPT public sector",
+   "n": 400
+  },
+  {
+   "query.title": "ChatGPT public administration",
+   "n": 400
+  },
+  {
+   "query.title": "ChatGPT e-government",
+   "n": 400
+  },
+  {
+   "query.title": "ChatGPT public service",
+   "n": 400
+  },
+  {
+   "query.title": "LLM government",
+   "n": 400
+  },
+  {
+   "query.title": "LLM public sector",
+   "n": 400
+  },
+  {
+   "query.title": "LLM public administration",
+   "n": 400
+  },
+  {
+   "query.title": "LLM e-government",
+   "n": 400
+  },
+  {
+   "query.title": "LLM public service",
+   "n": 400
+  }
+ ],
+ "n": 12000
+}

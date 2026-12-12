@@ -1,0 +1,560 @@
+% Target journal: Government Information Quarterly (Elsevier).
+% Alternative: Technological Forecasting & Social Change (Elsevier).
+\documentclass[preprint,12pt,authoryear]{elsarticle}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,graphicx,booktabs,longtable,array,tikz,hyperref,xcolor}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black}
+\journal{Government Information Quarterly}
+\begin{document}
+\begin{frontmatter}
+\title{Large Language Models in Government: A PRISMA 2020 Systematic Review of Use Cases, Deployment Patterns, Evidence, and Governance, with Implications for the UAE and Dubai}
+\author[hct]{Khaled Almi'ani\corref{cor1}}
+\ead{kalmiani@hct.ac.ae}
+% Co-authors can be added here, e.g. \author[aff]{Name} with a matching \address[aff]{...}
+\cortext[cor1]{Corresponding author.}
+\address[hct]{Faculty of Computer Information Science, Higher Colleges of Technology, P.O. Box 1626, Fujairah, United Arab Emirates}
+
+\begin{abstract}
+Large language models (LLMs) and other generative artificial intelligence (GenAI) tools have entered public administrations faster than any earlier digital-government technology, often through bottom-up use by individual officials before formal policy is in place. This article reports a PRISMA 2020 systematic review of empirical and design-evaluation studies on LLMs and GenAI used in, or evaluated for, government and public-sector work, published between 2020 and 2026. Four scholarly indexes (OpenAlex, Semantic Scholar, Crossref and arXiv) were queried programmatically on 11 December 2026, yielding 23{,}423 records. After automated title-rule filtering, de-duplication, title/abstract screening, rule-assisted eligibility assessment and a final manual re-reading of every candidate record, 132 studies were included. Every decision, the raw records and the extraction sheet are released for reproduction. The evidence base is very recent (86\% of studies appeared in 2025--2026), dominated by Asia-Pacific and European settings, and centred on document processing, internal productivity and citizen-facing question answering. Most studies are system designs or benchmark-style evaluations; field evidence on outcomes for citizens is scarce, sample sizes are rarely reported in abstracts, and no included study evaluated Arabic-language processing. Accountability and transparency, hallucination and accuracy, and skills and privacy concerns are the most frequently discussed risks, whereas explicit human-oversight mechanisms are rarely specified. Drawing on the findings and on the UAE National Strategy for Artificial Intelligence 2031, the UAE AI Ethics Principles and Guidelines, the UAE Charter for the Development and Use of Artificial Intelligence and Dubai's AI policies, the article proposes a taxonomy of government LLM use, a layered governance framework with practical recommendations for UAE and Dubai government entities, and a research agenda emphasising Arabic-language evaluation, outcome-based field studies and model-lifecycle accountability.
+\end{abstract}
+
+\begin{highlights}
+\item 132 studies of LLMs in government synthesised under PRISMA 2020
+\item Document work and citizen Q\&A dominate; field outcome evidence is scarce
+\item No included study evaluates Arabic-language LLM use in government
+\item Accountability, hallucination and privacy are the main reported risks
+\item Five-layer governance framework for UAE and Dubai government entities
+\end{highlights}
+
+\begin{keyword}
+Large language models \sep Generative AI \sep Public sector \sep Digital government \sep Systematic review \sep PRISMA \sep AI governance \sep United Arab Emirates
+\end{keyword}
+\end{frontmatter}
+
+\section{Introduction}
+\label{sec:intro}
+Governments have used artificial intelligence (AI) for more than a decade in areas such as fraud detection, predictive maintenance and automated case triage \citep{wirtz2019,zuiderwijk2021}. Large language models change that picture in three ways. First, they are general-purpose: the same model can draft a letter, summarise a file, answer a citizen's question and propose a policy option. Second, they are accessible: a public servant can start using a commercial chatbot in a browser without a procurement process or an IT project. Third, they produce fluent text that can be wrong, which shifts the main risk from visible system failure to plausible but incorrect output that enters administrative records and decisions.
+
+These properties create a governance problem that is specific to the public sector. Public organisations must respect legality, equal treatment, transparency and accountability, and they hold large volumes of personal and sensitive data. An LLM used to answer an enquiry about housing eligibility, to summarise a legal file or to classify a document's sensitivity therefore raises questions that a private firm can often treat as business choices but a government must treat as matters of public law and public trust. Evidence from the reviewed literature confirms that GenAI use in the public sector is already widespread and frequently bottom-up \citep{incS008}, and that governments are still building the guidance and experimentation structures needed to manage it \citep{incS090}.
+
+Earlier reviews of AI in government were completed before LLMs became widely available \citep{wirtz2019,zuiderwijk2021}, and the rapidly growing LLM-specific literature has not yet been synthesised with a transparent, reproducible protocol that also pays attention to regional and linguistic coverage. The Gulf Cooperation Council (GCC) is a case in point. The United Arab Emirates (UAE) has a national AI strategy with a dedicated objective on government services \citep{uaeaistrategy}, national AI ethics principles \citep{uaeethics}, a national AI charter \citep{uaecharter}, and federal guidance on AI in government \citep{uaegovpolicies,uaedesignai}. Dubai has its own AI principles \citep{dubaiethics} and, under the Dubai Universal Blueprint for Artificial Intelligence, appointed Chief AI Officers in 22 government entities in June 2024, including the Mohammed Bin Rashid Housing Establishment \citep{dubaicaio}. Yet the extent to which the international evidence base speaks to Arabic-language, GCC-specific deployments is not known.
+
+This review addresses that gap. It asks five research questions (RQs):
+\begin{description}
+\item[RQ1] Which use cases of LLMs in government and the public sector are reported?
+\item[RQ2] Which models and deployment patterns are used (for example, retrieval-augmented generation, fine-tuning, agents, open-weight on-premises versus commercial cloud services)?
+\item[RQ3] How have these uses been evaluated, and what benefits are evidenced?
+\item[RQ4] Which risks are reported, and which governance responses are proposed or tested?
+\item[RQ5] How is the research distributed across regions and languages, with particular attention to Arabic and the GCC/UAE context?
+\end{description}
+
+The article makes four contributions. (i) It provides a reproducible PRISMA 2020 review \citep{page2021prisma} with all raw records, screening decisions and the extraction sheet released. (ii) It offers a taxonomy that links government functions, technical patterns and governance controls. (iii) It translates the evidence into a governance framework for UAE and Dubai government entities, grounded in verified official policy documents. (iv) It sets out a research agenda. The review deliberately does not propose a maturity model for process excellence or an architecture for cross-entity agentic services; those questions are addressed in separate work, and the present article focuses on what the published evidence on LLM use in government does and does not show.
+
+The remainder of the article is organised as follows. Section~\ref{sec:background} reviews the background and the UAE policy context, and Section~\ref{sec:method} describes the protocol. Section~\ref{sec:results} reports the descriptive results and the quality appraisal. Section~\ref{sec:thematic} presents the thematic synthesis by research question, and Section~\ref{sec:discussion} discusses it. Section~\ref{sec:taxonomy} presents the taxonomy, and Section~\ref{sec:framework} the governance framework for the UAE and Dubai. Section~\ref{sec:agenda} sets out the research agenda, Section~\ref{sec:limits} the limitations, and Section~\ref{sec:conclusion} concludes.
+
+\section{Background}
+\label{sec:background}
+\subsection{From AI in government to generative AI in government}
+Research on AI in the public sector before 2022 concentrated on predictive and classification systems: risk scoring, fraud detection, chatbots built on intent classification, and computer vision for inspection. Reviews of that period identified a broad set of applications and an equally broad set of challenges, including data quality, legal uncertainty, organisational resistance and the difficulty of explaining algorithmic decisions to citizens \citep{wirtz2019}. A later systematic review of AI in public governance concluded that the literature was dominated by conceptual work, that empirical evidence on outcomes was thin, and that research on the implications of AI for public values, accountability and citizen--state relations needed to be strengthened \citep{zuiderwijk2021}.
+
+Generative models change several assumptions of that literature. Earlier systems were usually built for a single, well-defined task and procured as projects; their errors were often detectable as misclassifications. LLMs are general-purpose text generators that can be adapted by prompting alone, accessed through consumer interfaces and embedded in office software. Their characteristic failure is fluent, confident and wrong output. Retrieval-augmented generation \citep{lewis2020rag}, in which a model is conditioned on documents retrieved from a curated source, has become the standard technical response, because it allows answers to be tied to authoritative content and, in principle, to be cited and audited. More recent agentic designs allow a model to plan multi-step tasks, call tools and act on records, which further shifts the governance question from ``is the text correct?'' to ``was the action appropriate and authorised?''.
+
+\subsection{Why the public sector is a distinct setting}
+Three features make government a distinct setting for LLMs. First, \emph{legal accountability}: administrative decisions must have a lawful basis, be reasoned and be open to challenge; a model's contribution to a decision must therefore be traceable. Second, \emph{universal service and equal treatment}: governments cannot choose their customers, and a service that works well for fluent English speakers but poorly for others raises equity concerns that a private firm might treat as a market choice. Third, \emph{data stewardship}: public bodies hold large volumes of personal, financial and sometimes classified data, and they are subject to data protection law, records-management obligations and, increasingly, data-sovereignty expectations. These features explain why the risks most discussed in the included studies (accountability, accuracy and privacy) differ in emphasis from those that dominate the private-sector GenAI literature, where productivity and competitive advantage are often the primary concerns.
+
+\subsection{The UAE and Dubai policy context}
+The UAE was among the first countries to adopt a national AI strategy and to appoint a minister for AI. The National Strategy for Artificial Intelligence 2031 sets eight objectives, including deploying AI in priority sectors and government services, and ensuring strong governance and effective regulation \citep{uaeaistrategy}. The UAE AI Ethics Principles and Guidelines, published in December 2022, provide non-binding guidance for the ethical design and deployment of AI in both the public and private sectors \citep{uaeethics}. In 2024 the UAE Charter for the Development and Use of Artificial Intelligence set out principles covering, among others, human--machine relations, safety, algorithmic bias, data privacy, transparency, human oversight, and governance and accountability \citep{uaecharter}. The federal government portal describes the creation of Chief Executive Officer for AI roles in federal entities and a UAE Council for AI to oversee AI integration in government departments \citep{uaegovpolicies}, and federal design guidance sets concrete rules for the responsible use of AI in government digital services \citep{uaedesignai}. At emirate level, Dubai issued AI principles and an ethics toolkit in 2019 \citep{dubaiethics}, and in 2024 launched the Dubai Universal Blueprint for Artificial Intelligence, under which Chief AI Officers were appointed in 22 Dubai government entities \citep{dubaicaio}. This dense policy environment makes the UAE a useful case for asking how international evidence on government LLM use can be turned into operational practice.
+
+\section{Method}
+\label{sec:method}
+\subsection{Protocol and reporting standard}
+The review follows the PRISMA 2020 statement \citep{page2021prisma}. The completed PRISMA 2020 checklist is given in \ref{app:prisma}. The protocol was not registered in advance; this is acknowledged as a limitation (Section~\ref{sec:limits}). All scripts, raw search outputs, screening decisions and the extraction sheet are available in the accompanying data package (see Data availability), so that every count reported below can be regenerated.
+
+\subsection{Information sources and search strategy}
+Four sources with open, documented application programming interfaces were queried programmatically on 11 December 2026 (between about 07:55 and 08:30 Gulf Standard Time; exact UTC timestamps are stored in the search logs): OpenAlex, Semantic Scholar, Crossref and arXiv. Together these indexes cover most journal and conference outputs indexed by Scopus, Web of Science, IEEE Xplore and the ACM Digital Library, together with preprints. Subscription databases (Scopus, Web of Science) could not be queried directly; this is discussed in Section~\ref{sec:limits}.
+
+The search combined two concept blocks: an LLM block (\textit{``large language model'', ``large language models'', LLM, LLMs, ``generative AI'', ``generative artificial intelligence'', ChatGPT, GPT-4}) and a government block (\textit{government, ``public sector'', ``public administration'', e-government, ``public service'', ``public services''}). The exact strings were:
+\begin{itemize}
+\item \textbf{OpenAlex} (\texttt{/works}): \texttt{title.search} on the LLM block AND \texttt{title.search} on the government block, publication date 2020-01-01 to 2026-12-31; all 444 matching records were retrieved.
+\item \textbf{Semantic Scholar} (\texttt{/graph/v1/paper/search/bulk}): the two blocks joined with the Boolean operator \texttt{+}, matched against titles and abstracts, years 2020--2026; all 2{,}801 matching records were retrieved.
+\item \textbf{Crossref} (\texttt{/works}): two runs. The first used eight relevance-ranked bibliographic queries (``large language model government'', ``large language models public sector'', ``generative AI government'', ``generative AI public sector'', ``ChatGPT government'', ``ChatGPT public administration'', ``LLM public administration'', ``generative artificial intelligence public services''; first 1{,}000 records per query; 8{,}000 records, 6{,}341 unique DOIs). Because relevance ranking drifts toward generic records beyond the first few hundred results, a second, sharper run issued 30 title-field queries (\texttt{query.title}) formed from every pairing of six LLM terms (``large language model'', ``large language models'', ``generative AI'', ``generative artificial intelligence'', ``ChatGPT'', ``LLM'') with five government terms (government, ``public sector'', ``public administration'', e-government, ``public service''), 400 records per query (12{,}000 records, 4{,}819 unique DOIs). Both runs are reported in the flow diagram (20{,}000 Crossref records in total).
+\item \textbf{arXiv} (\texttt{/api/query}): title field search on the LLM block AND the government block; all 178 matching records were retrieved.
+\end{itemize}
+The start year 2020 was chosen to capture the first GPT-3-era applications; in practice no eligible study predated 2023.
+
+\subsection{Eligibility criteria}
+Studies were included if they (a) concerned the use, deployment, evaluation or adoption of LLMs or text-generating GenAI by or for government or public-sector organisations; (b) reported primary empirical data or a designed system with some form of evaluation (experiments, benchmarks, case studies, surveys, interviews, field or pilot data); (c) were published 2020--2026; and (d) were written in English with an available abstract.
+
+Exclusion criteria were applied in a fixed order and recorded with a reason code: E1 non-research items (editorials, corrections, datasets, peer-review reports, teaching cases); E2 no usable abstract; E3 non-English; E4 secondary studies (reviews, surveys of literature, bibliometrics), which were used as background but not synthesised; E5 no government or public-sector use context; E6 regulation of AI by governments without government use; E7 education-only settings; E8 clinical settings. At the manual re-reading stage, G1 not about LLM or GenAI use in government, G2 conceptual, position or proposal paper with no empirical data or evaluation, G3 non-research item, G4 secondary study and G5 duplicate record were excluded. At eligibility, F1 conceptual or opinion papers with no empirical component, F2 records with no empirical or design-evaluation component reported, and F3 secondary or agenda papers identified at this stage were excluded.
+
+\subsection{Selection process}
+Selection proceeded in four steps. First, an automation step required each record's title to contain at least one LLM term and one government term (regular expressions are given in the released script \texttt{02\_screen.py}) and a publication year within 2020--2026; this step aligned the broader Semantic Scholar and Crossref results with the title-level OpenAlex and arXiv searches, so that the review focuses on studies whose primary subject is LLMs in government. Second, duplicates were removed by DOI and by normalised title, retaining the record with the richest abstract. Third, titles and abstracts were screened against E1--E8 and eligibility was assessed against F1--F3 using transparent keyword rules that proposed a decision and reason for each record. Fourth, because keyword rules are blunt, the reviewer re-read the full title and abstract of every candidate study that survived these rules and removed those that were not about LLMs or GenAI actually used in, or evaluated for, government or public-sector work, recording a reason code (G1--G5) for each removal. Screening was therefore carried out by a single reviewer using rule-assisted decisions followed by a manual check of all included candidates. All rules and decisions are released. Eligibility was assessed on the full bibliographic record and abstract; full texts were not systematically retrieved. The absence of a second independent screener is a limitation (Section~\ref{sec:limits}).
+
+\subsection{Data items and extraction}
+For each included study the following items were extracted into a CSV sheet: identifiers (DOI, arXiv or index ID, verified link), year, venue, publication type, author affiliation countries (from OpenAlex where available), region (study setting or author affiliation), use cases, deployment pattern, research method, reported risks and governance themes, and languages addressed. Use cases, deployment patterns, methods, risks and languages were coded from titles and abstracts with documented, multi-label keyword dictionaries (released in \texttt{03\_eligibility\_extract.py}). A study can therefore carry several codes, and percentages for coded categories do not sum to 100\%. Codes record what a study reports in its abstract, not a judgement of what it achieved.
+
+\subsection{Quality appraisal}
+Because the included studies span quantitative, qualitative, mixed-methods and design-science work, a Mixed Methods Appraisal Tool (MMAT)-style checklist \citep{hong2018mmat} was adapted to the information available in abstracts. Five criteria were scored 0 or 1: Q1 a clear aim or research question; Q2 an explicit research design; Q3 a reported sample or dataset size; Q4 reported results or findings; Q5 acknowledged limitations, challenges or risks. Totals of 4--5 were classed as high, 3 as moderate and 0--2 as low reporting quality. In line with MMAT guidance, scores were used to describe the evidence base and in sensitivity reading, not to exclude studies. Because the appraisal is abstract-based, it measures reporting quality more than methodological rigour.
+
+\subsection{Synthesis}
+Descriptive statistics were computed for year, region, use case, method, deployment pattern and risk. A thematic synthesis \citep{braun2006} was then carried out by reading the abstracts within each coded category and grouping recurring findings into themes organised by RQ. No meta-analysis was attempted, because outcomes, metrics and designs were too heterogeneous.
+
+\section{Results}
+\label{sec:results}
+\subsection{Study selection}
+Figure~\ref{fig:prisma} shows the flow of records. The searches returned 23{,}423 records (OpenAlex 444; Semantic Scholar 2{,}801; Crossref 20{,}000; arXiv 178). The automation step removed 22{,}006 records whose titles did not contain both an LLM term and a government term, or that fell outside the date range, and 981 duplicates were removed, leaving 436 records for title/abstract screening. Of these, 192 were excluded (E1: 15; E2: 69; E3: 17; E4: 26; E5: 50; E6: 4; E7: 11; E8: 0). The remaining 244 records were assessed for eligibility against criteria F1--F3, and 73 were excluded (F1: 2; F2: 68; F3: 3), leaving 171 candidate studies.
+
+As a final quality step, the full title and abstract of each of the 171 candidates were re-read manually, without keyword rules, to confirm that the study was about LLMs or GenAI actually used in, or evaluated for, government or public-sector work. This removed 39 records (Figure~\ref{fig:prisma}): 20 were not about government use of LLMs or GenAI (G1; for example a study of outages of public LLM services, a study of journalists' experiences of government restrictions on ChatGPT, a corpus study of machine translation of government work reports, and a study of LLM memorisation risks in generic enterprise fine-tuning); 11 were conceptual, position or proposal papers with no empirical data or evaluation (G2); five were special-issue introductions, letters or a conference presentation (G3); two were literature reviews (G4); and one was a duplicate record of the same case study (G5). In total, 132 studies were included in the review (\ref{app:studies}). The reasons for every exclusion are recorded in the released screening file.
+
+\paragraph{Contribution of Crossref.} Crossref returned 20{,}000 records, of which 682 met the title rule (183 unique records from the first run and 228 from the second). Of the 436 records screened, 240 were also found in Crossref, but only seven were found \emph{only} in Crossref, and none of the seven had an abstract in Crossref, so all were excluded at E2. The low unique yield therefore does not reflect an empty or irrelevant retrieval: Crossref indexed most of the same studies as OpenAlex and Semantic Scholar, but with fewer abstracts. At least four of the seven Crossref-only records look relevant by title (for example, studies of civil servants' perceptions of GenAI and of a government AI foundation model) and would be priority items for full-text retrieval in an update.
+
+\begin{figure}[!ht]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[box/.style={draw, rectangle, rounded corners=2pt, align=left, text width=6.2cm, font=\small, minimum height=1.5cm, anchor=north west}, side/.style={draw, rectangle, rounded corners=2pt, align=left, text width=7.4cm, font=\small, minimum height=1.5cm, anchor=north west}, lab/.style={draw, fill=blue!10, rotate=90, font=\small\bfseries, align=center, anchor=south, inner sep=2pt}, >=Stealth]
+\node[box] (id) at (0,0) {Records identified from databases ($n=23{,}423$):\\ OpenAlex $n=444$; Semantic Scholar $n=2{,}801$\\ Crossref $n=20{,}000$ (two runs); arXiv $n=178$};
+\node[side] (rm) at (8.2,0) {Records removed before screening:\\ Removed by automation (title rule or date) $n=22{,}006$\\ Duplicate records removed $n=981$};
+\node[box] (scr) at (0,-3.8) {Records screened (title/abstract)\\ $n=436$};
+\node[side] (ex1) at (8.2,-3.2) {Records excluded $n=192$:\\ E1 non-research item $n=15$; E2 no abstract $n=69$; E3 non-English $n=17$; E4 secondary study $n=26$; E5 no government use context $n=50$; E6 AI regulation only $n=4$; E7 education $n=11$};
+\node[box] (el) at (0,-7.6) {Records assessed for eligibility (rule-assisted)\\ $n=244$};
+\node[side] (ex2) at (8.2,-7.0) {Records excluded $n=73$:\\ F1 conceptual/opinion $n=2$; F2 no empirical or design evaluation $n=68$; F3 secondary/agenda paper $n=3$};
+\node[box] (man) at (0,-11.0) {Candidate studies re-read manually (title and abstract)\\ $n=171$};
+\node[side] (ex3) at (8.2,-10.5) {Records excluded after manual re-reading $n=39$:\\ G1 not LLM/GenAI use in government $n=20$; G2 conceptual/proposal, no evaluation $n=11$; G3 non-research item $n=5$; G4 secondary study $n=2$; G5 duplicate $n=1$};
+\node[box, fill=green!8] (inc) at (0,-14.2) {Studies included in review\\ $n=132$};
+\draw[->] (id.south west)++(3.1,0)--(3.1,-3.8); \draw[->] (scr.south west)++(3.1,0)--(3.1,-7.6); \draw[->] (el.south west)++(3.1,0)--(3.1,-11.0); \draw[->] (man.south west)++(3.1,0)--(3.1,-14.2);
+\draw[->] (6.2,-0.75)--(8.2,-0.75); \draw[->] (6.2,-4.55)--(8.2,-4.55); \draw[->] (6.2,-8.35)--(8.2,-8.35); \draw[->] (6.2,-11.75)--(8.2,-11.75);
+\node[lab] at (-0.35,-1.6) {Identification};
+\node[lab] at (-0.35,-10.3) {Screening / eligibility};
+\node[lab] at (-0.35,-15.6) {Included};
+\end{tikzpicture}}
+\caption{PRISMA 2020 flow diagram. All counts are generated by the released scripts from the raw search outputs of 11 December 2026 and the recorded manual decisions. No reports were sought separately for retrieval: assessment used the bibliographic record and abstract.}
+\label{fig:prisma}
+\end{figure}
+
+\subsection{Publication years and outlets}
+The literature is very recent (Figure~\ref{fig:year}). Two included studies were published in 2023, 17 in 2024, 43 in 2025 and 70 in 2026 (to 11 December). Thus 113 of the 132 studies (86\%) appeared in the last two years. Nine studies (7\%) were preprints; the remainder appeared in journals, conference proceedings or other indexed outlets. The rapid growth means that many findings concern model generations that have since been superseded, a point raised explicitly in a recent analysis of UAE government AI \citep{bgShortLived}.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.62\textwidth]{fig_year.pdf}
+\caption{Included studies by publication year ($n=132$; 2026 is partial, to 11 December).}
+\label{fig:year}
+\end{figure}
+
+\subsection{Regions and languages}
+Figure~\ref{fig:region} shows the regional distribution, coded from the study setting described in the title or abstract or, where none was stated, from author affiliation countries. Asia-Pacific settings were the most frequent (53 studies, 40\%), followed by Europe (33, 25\%), Latin America (11, 8\%), North America (8, 6\%), the GCC (7, 5\%) and multi-region studies (6, 5\%). Africa (2) and other settings (3) were rarely represented, and the region could not be determined for nine studies (7\%).
+
+Language coverage is thin. Only 30 studies (23\%) named a language other than English in their title or abstract. The most frequent were Indonesian or Malay (6), Chinese (5), Spanish or Portuguese (5) and German (4); eight studies addressed multilingual or low-resource settings, for example Nepali municipal services \citep{incS069} and multilingual access for immigrants in Norway \citep{incS043}. No included study evaluated or explicitly addressed Arabic, even though seven studies were set in the GCC. These were adoption, readiness or challenge studies using surveys or interviews with public employees \citep{incS014,incS038,incS070,incS071,incS129}, with one notable exception: an audit-oriented evaluation of six LLMs for UAE government data classification on more than 10{,}000 documents \citep{incS106}. The only Arabic-aware work retrieved for the Gulf, a narrative review of generative AI in IT service management for Saudi government organisations, was excluded as a secondary study \citep{bgSaudiITSM}.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.66\textwidth]{fig_region.pdf}
+\caption{Included studies by region (study setting or, if not stated, author affiliation; $n=132$).}
+\label{fig:region}
+\end{figure}
+
+\subsection{Use cases, methods, deployment patterns and risks}
+Figures~\ref{fig:usecase}--\ref{fig:risk} summarise the multi-label codes. Document processing (66 studies, 50\%), internal productivity (55, 42\%) and citizen services and chatbots (48, 36\%) were the leading use cases, followed by legal and regulatory work (28, 21\%), policy analysis and drafting (22, 17\%), procurement, finance and tax (20, 15\%), and open data and statistics (13, 10\%). Urban and transport (10), public safety (6) and health and social services (6) were addressed by few studies.
+
+Design-science work (proposed systems, frameworks or prototypes; 94 studies, 71\%) and experiments or benchmarks (79, 60\%) dominated the methods. Case studies (31, 23\%), quantitative surveys (28, 21\%) and qualitative interviews (19, 14\%) were less common.
+
+Commercial models accessed through cloud services or chat interfaces were the most frequently named deployment pattern (59, 45\%). Retrieval-augmented generation (RAG; 21, 16\%), fine-tuning (19, 14\%), agentic or tool-using architectures (19, 14\%), prompt engineering without other adaptation (15, 11\%) and open-weight or on-premises models (12, 9\%) were less frequent, and 39 studies (30\%) did not specify a pattern in the abstract.
+
+Among risks, accountability and transparency (57, 43\%) led, followed by hallucination and accuracy (38, 29\%), skills and workforce (31, 23\%), privacy and security (29, 22\%), trust and legitimacy (24, 18\%), procurement, vendor and cost issues (24, 18\%), and bias and fairness (13, 10\%). Explicit human-oversight mechanisms were mentioned in only six studies (5\%).
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.66\textwidth]{fig_usecase.pdf}
+\caption{Use cases reported in included studies (multi-coded; $n=132$).}
+\label{fig:usecase}
+\end{figure}
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.49\textwidth]{fig_method.pdf}\hfill
+\includegraphics[width=0.49\textwidth]{fig_deploy.pdf}
+\caption{Research methods (left) and deployment patterns (right) (multi-coded; $n=132$).}
+\label{fig:method}
+\end{figure}
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.62\textwidth]{fig_risk.pdf}
+\caption{Risk and governance themes reported (multi-coded; $n=132$).}
+\label{fig:risk}
+\end{figure}
+
+\subsection{Quality appraisal}
+Reporting quality was mixed (Table~\ref{tab:mmat}). Thirty-nine studies (30\%) were rated high, 46 (35\%) moderate and 47 (36\%) low; the mean score was 2.9 of 5. Most abstracts stated an aim (104, 79\%) and reported results (115, 87\%), but only 84 (64\%) stated an explicit design, 64 (48\%) acknowledged limitations or risks, and only 13 (10\%) reported a sample or dataset size in a form that could be recognised (for example, a number of respondents, documents or agencies). The low Q3 score is partly an artefact of abstract-based appraisal, but it also reflects a literature in which many evaluations are small, internal or not described in enough detail to judge generalisability.
+
+\begin{table}[!ht]
+\centering\small
+\caption{MMAT-style appraisal of reporting quality (abstract-based; $n=132$).}
+\label{tab:mmat}
+\begin{tabular}{p{8.5cm}rr}
+\toprule
+Criterion & Met ($n$) & \% \\
+\midrule
+Q1 Clear aim or research question & 104 & 79 \\
+Q2 Explicit research design & 84 & 64 \\
+Q3 Sample or dataset size reported & 13 & 10 \\
+Q4 Results or findings reported & 115 & 87 \\
+Q5 Limitations, challenges or risks acknowledged & 64 & 48 \\
+\midrule
+High (4--5) / Moderate (3) / Low (0--2) & \multicolumn{2}{r}{39 / 46 / 47} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Thematic synthesis}
+\label{sec:thematic}
+This section synthesises the included studies by research question. Examples are drawn from the abstracts of the included studies; where a finding is reported, it is the finding as stated by the study's authors and has not been independently verified.
+
+\subsection{RQ1: Use cases}
+\paragraph{Theme 1: Citizen enquiries and service navigation.} The most visible use case is answering citizens' questions. Early work framed LLMs as a way to cope with an ``unprecedented volume'' of enquiries by generating guidance for officials who respond to citizens \citep{incS001}. A fine-tuned GPT-4 question-answering system was built on more than 1{,}000 curated government FAQs to improve citizen access to e-government services \citep{incS020}, and a Singapore agency piloted a citizen question--answer recommender that combined earlier service-level prediction work with ChatGPT components \citep{incS006}. In Brazil, a federal management and performance programme was supported by an LLM chatbot whose users' experience was studied \citep{incS052}, and in Indonesia a chatbot for the Smart Indonesia Program was evaluated for information dissemination \citep{incS068}. Government citizen hotlines were addressed by combining a knowledge graph with an LLM to improve dispatch accuracy \citep{incS030}.
+
+Two studies show how much the design of the content layer matters. In Nepal, a retrieval-augmented system outperformed a fine-tuned multilingual model on semantic accuracy, robustness to paraphrasing and factual consistency, and human evaluation on real user queries confirmed higher relevance and fewer hallucinations in the retrieval-based outputs \citep{incS069}. In Thailand, three commercial LLMs (GPT-4o mini, Gemini 2.5 Flash and Claude 3.5 Haiku) were embedded in a LINE chatbot over the same knowledge base and rated by 141 village health volunteers on six dimensions \citep{incS075}; using the same knowledge base isolates the effect of the model. A recurring finding is that citizen-facing systems are framed as \emph{assistants} that triage and explain rather than as decision-makers, and that their value depends on curated, up-to-date service content.
+
+\paragraph{Theme 2: Document-intensive administration.} Document processing was the largest category, and it is also where the clearest quantitative results appear. A pre-registered field experiment in a public-sector setting found mixed effects: on a document-understanding task the GenAI group improved answer quality by 17\% and task completion time by 34\% relative to controls, but on a data-analysis task quality fell by 12\% with no significant difference in time \citep{incS025}. The authors conclude that the benefits are task-dependent and possibly respondent-dependent, which is an important caution against generalising from document tasks to analytical ones. Other studies address plain-language simplification of court-of-accounts decisions in Brazil, comparing two LLMs and five prompting techniques across 140 generated texts \citep{incS042}; improving the readability of the Lisbon municipality's annual financial reports, as judged by twelve public-sector finance experts \citep{incS028}; multi-agent review and rewriting of public-service descriptions on the Brazilian Gov.br portal against ten linguistic and seven legal criteria \citep{incS031}; and multi-agent generation of semi-structured administrative documents from semantic templates \citep{incS013}.
+
+Confidentiality is a second strand within document work. One study examined whether ChatGPT could anonymise personal data in government texts and analysed the possibilities, risks and ethical implications \citep{incS040}; another used LLMs to detect and redact confidential content in documents prepared for public disclosure, a process that agencies still perform manually \citep{incS048}. The UAE audit-first evaluation classified document sensitivity with six LLMs under four prompting conditions on 10{,}106 documents and stressed that benchmark scores are unsafe when taxonomies, retrieval indexes and prediction provenance cannot be audited \citep{incS106}. Records management is also affected: a Swedish--Croatian study examined how LLM use changes what counts as a public record and how it should be managed for accountability \citep{incS016}. Finally, an LLM-assisted workflow for cataloguing California electronic government publications evaluated eight LLM variants and found that generated records remained inconsistent, particularly for subject analysis, so that a hybrid of scripted metadata extraction and limited LLM summaries worked better \citep{incS120}.
+
+\paragraph{Theme 3: Internal productivity and work redesign.} A substantial strand examines how public employees use GenAI for everyday work and with what perceived effect. The Dubai and UAE evidence is mainly of this type: interviews with UAE government officers on integrating ChatGPT across bodies to improve customer journeys \citep{incS014}, a study of GenAI adoption among Dubai government employees \citep{incS038}, and a study of employee readiness for ChatGPT in the Dubai Government \citep{incS070}. Comparable work covers Oman \citep{incS071}, Bahrain \citep{incS129}, Thailand \citep{incS019}, Vietnam \citep{incS088}, Korea \citep{incS130}, Finland \citep{incS131} and EU administrations \citep{incS123}. Several are large: a study of Korean civil servants analysed responses from 1{,}608 officials \citep{incS130}, and the Finnish study surveyed 437 employees of a regional wellbeing organisation and 218 employees across 104 municipalities \citep{incS131}. One study used administrative data from 20 Peruvian national public organisations to estimate the effect of AI adoption, including GenAI, on administrative efficiency \citep{incS103}; such outcome-oriented designs are rare. Qualitative work complements the surveys: a 2.5-year ethnography of GenAI work-support tools in two Finnish organisations describes mechanisms through which practitioners become ``moral crumple zones'' who carry the burden of ensuring ethical and effective use \citep{incS113}, and an Australian study of 37 interviews across 22 agencies emphasises a relational view of adoption \citep{incS110}, and Swiss practitioners prioritised measures to increase adoption in a decentralised, compliance-oriented administration \citep{incS082}.
+
+\paragraph{Theme 4: Legal, regulatory and policy work.} LLMs are used to produce or check legal opinions in administrative procedures \citep{incS127}, to support policy research units, as in a Taiwanese science-and-technology policy centre where literacy, knowledge and ownership ``boundaries'' shaped how GenAI outputs were trusted and used \citep{incS044}, and to analyse large volumes of governance text \citep{incS101}. A Canadian study fine-tuned a model on past policy data to test whether it could outperform a general-purpose foundation model for briefing notes \citep{incS092}. In the Netherlands, the Grip on LLMs evaluation suite was developed with a major municipal organisation to test models against public-administration values and Dutch-language requirements \citep{incS084}. In the area of rule-based government, a study generated citizen-focused explanations from rule-engine traces and examined the risk that LLMs hallucinate facts or omit legally relevant information \citep{incS083}. Procurement is a further application: Swiss work generated and evaluated sustainable procurement criteria by in-context prompting \citep{incS087}. Together, these studies position the LLM as a drafting and checking aid inside legal workflows rather than as the legal decision-maker.
+
+\paragraph{Theme 5: Data, finance, monitoring and enforcement.} Smaller clusters address natural-language access to open government data, financial and regulatory assistants such as a ministry-of-finance LLM in Indonesia \citep{incS012}, and forecasting and analysis for public bodies. A hybrid CPI forecasting study in New Zealand found that a statistical model (SARIMA) achieved the lowest error (RMSE 100.61) in the volatile period, while GPT-4 prompted with Monetary Policy Statements reached an RMSE of 109.47 and 78.9\% directional accuracy, suggesting a complementary rather than replacement role \citep{incS062}. In enforcement, an LLM-assisted pipeline for U.S. Environmental Protection Agency citizen tips filtered out 80.5\% of irrelevant tips and raised routing accuracy from 31.8\% to 82.4\% relative to the existing system \citep{incS053}; a municipal-contracts study built a corpus of 21{,}629 Iowa interlocal agreements for LLM-based analysis \citep{incS100}; and public-agency crisis communication was supported by LLMs that interpret social-media discourse while raising accuracy, privacy and accountability risks \citep{incS085}. Another study assessed whether government websites are ready to be read by GenAI search engines, developing and validating an AI Readiness Index \citep{incS079}.
+
+\paragraph{Theme 6: Agents and process automation.} A small but fast-growing strand studies agentic designs. The Canadian National Research Council launched 22 GenAI pilot projects and reported on an agent that automates performance measurement, data management and insight reporting \citep{incS036}. Other work uses LLMs to generate BPMN 2.0 process models from natural-language administrative procedures \citep{incS102}, or to build a Copilot that supports local-government officials in reviewing cultural projects against Sustainable Development Goal targets, with a closed knowledge base, human review and audit records, evaluated formatively on nine synthetic scenarios \citep{incS077}. A different line of work tests behaviour rather than text quality: one study built four expert-validated public-service scenarios, collected 2{,}400 trajectories from ten LLMs under four prompt conditions and compared them with human runs, showing what self-directed agents actually do when instructions are underspecified \citep{incS116}. Work of this kind is directly relevant to governments that are moving from chat assistants to agents that can read and modify records.
+
+\subsection{RQ2: Models and deployment patterns}
+Three patterns dominate. The first is \emph{direct use of commercial models}, typically ChatGPT or GPT-4 through a chat interface or API, which is common in adoption studies and early pilots. The second is \emph{grounded generation}, in which an LLM is connected to a curated knowledge base by RAG \citep{lewis2020rag} or a knowledge graph \citep{incS030}; a public-sector proof-of-concept study that combined RAG with F1-based evaluation and user satisfaction surveys illustrates the approach \citep{incS061}. The third is \emph{adaptation}, through fine-tuning on government data \citep{incS020,incS092} or the construction of government-domain models.
+
+Several studies compare patterns directly, and their results are among the most decision-relevant in the review. In Nepal, retrieval outperformed fine-tuning \citep{incS069}. In a Canadian municipal platform, a build-or-buy analysis over 201 test cases and 11 architectures found that a local open-weights model paired with ontology-aware retrieval performed within a single exact match of the cloud benchmark, which the authors read as strong support for an in-house approach given data-sovereignty, cost and lock-in constraints \citep{incS063}. In Germany, the MÖVE benchmark evaluated 39 models on summarisation, question answering and topic extraction together with governance criteria such as hallucination tendency, energy consumption and provider transparency \citep{incS109}; first results showed trade-offs with no single model excelling on all dimensions, and estimated energy consumption varying more than 60-fold \citep{incS081}. These studies argue for evaluating models on public-sector criteria beyond accuracy.
+
+Open-weight or on-premises deployment, motivated by data sovereignty and confidentiality, is reported in about one in eleven studies. The relatively low share of explicit on-premises or sovereign deployments is notable given that confidentiality is among the most cited risks. In 30\% of studies the deployment pattern was not stated in the abstract, which limits the ability of practitioners to learn from them.
+
+\subsection{RQ3: Evaluation and evidenced benefits}
+Evaluation practice is uneven. Technical studies typically report accuracy, F1 or similar scores on a task-specific dataset, sometimes with expert ratings or user surveys. Adoption studies report perceived usefulness, ease of use, readiness or satisfaction, often using technology acceptance or related models \citep{incS129,incS070,incS088}. Very few studies measure outcomes that matter to citizens, such as resolution time, error rates in decisions, complaints or equity of service, in live operation. The Peruvian administrative-data study \citep{incS103}, the pre-registered field experiment \citep{incS025} and the EPA tip-routing case \citep{incS053} are among the small number that report measured performance against a baseline, and even these concern internal processes rather than citizen outcomes.
+
+Where benefits are evidenced, they are mostly \emph{efficiency} benefits: reduced drafting and search time, faster triage and greater consistency in routine documents. The field experiment adds an important qualification, because the same tools improved one task and degraded another \citep{incS025}. Evidence on \emph{effectiveness} (better decisions) and \emph{legitimacy} (greater trust or fairness) is limited and largely perceptual. Several studies caution that benchmark scores are unsafe as a basis for deployment when taxonomies, retrieval indexes and model provenance are not auditable \citep{incS106}, and that findings about specific models lose validity quickly as model families are replaced \citep{bgShortLived}.
+
+\subsection{RQ4: Risks and governance responses}
+\paragraph{Accountability and transparency.} The most frequent concern is who is responsible for an output that a model drafted and an official approved. The ethnographic evidence suggests that responsibility often falls on the individual user \citep{incS113}, and legal-opinion studies stress reliability where decisions have lasting consequences \citep{incS127}. Proposed responses include documentation requirements, explanation generation tied to deterministic rule traces \citep{incS083}, audit records inside tools \citep{incS077} and structured experimentation guidelines \citep{incS090}.
+
+\paragraph{Hallucination and accuracy.} Plausible but incorrect output is the central technical risk. Responses include grounding through RAG or knowledge graphs \citep{incS069,incS030}, restricting systems to curated content, and requiring human review. However, only six studies specified a human-oversight mechanism in their abstract, which suggests that ``human in the loop'' is more often assumed than designed and tested.
+
+\paragraph{Privacy, security and sovereignty.} Concerns include the transfer of personal data to external services, leakage of sensitive documents and the sensitivity of operational data \citep{incS040,incS048,incS112}. Responses include anonymisation, synthetic data \citep{incS112}, data-classification gates \citep{incS106} and on-premises deployment \citep{incS063}.
+
+\paragraph{Skills, trust and organisational readiness.} Adoption studies consistently report that employee readiness, training, organisational support and leadership matter as much as model quality \citep{incS070,incS123,incS131}. Bottom-up use without guidance is widespread \citep{incS008}, and structured experimentation is proposed as a way for governments to learn safely \citep{incS090}. A study of regulatory constraints describes how compliance requirements shape and sometimes stall implementation in public organisations \citep{incS097}.
+
+\paragraph{Procurement, vendor dependence and bias.} Procurement and vendor lock-in, cost and bias are discussed less often than one might expect. Bias was mentioned in 10\% of studies, and few studies tested whether systems treated different groups or languages equally. Exceptions include language-access work comparing LLM-based, neural and human translation of government legal documents with 27 professional translators \citep{incS104}, and a study of how immigrants in Norway use and perceive GenAI to overcome language and administrative barriers in public services \citep{incS043}. A study of digital divides in India's e-government platforms similarly examines how linguistic, cultural and literacy gaps limit access to welfare schemes and how conversational interfaces may help \citep{incS074}.
+
+\subsection{RQ5: Regional and linguistic distribution}
+The evidence base is concentrated in Asia-Pacific and Europe. GCC studies are growing but are mostly perception studies with public employees, often in Dubai \citep{incS038,incS070} and in other Gulf states \citep{incS071,incS129}. The study on integration of ChatGPT across UAE government bodies emphasises customer-journey benefits and the need for responsible deployment \citep{incS014}. Non-English evaluation does exist elsewhere, which shows what is feasible: Dutch \citep{incS084}, German \citep{incS109}, Nepali \citep{incS069} and Spanish translation \citep{incS104} are all treated as first-class evaluation dimensions. The near-absence of Arabic-language evaluation in the included studies is the clearest gap: for Arabic-speaking governments, it is not possible to infer from this literature how well current models handle Arabic administrative language, dialectal citizen queries, or bilingual Arabic--English service content. This aligns with federal design guidance that machine-generated Arabic and English content must be reviewed by fluent writers \citep{uaedesignai}.
+
+\subsection{Cross-cutting synthesis: strength of evidence by use case}
+Reading the studies across research questions shows that the strength of evidence differs sharply by use case. For \emph{document-centred work}, the evidence is the most mature, because tasks have clear inputs and outputs and can be scored by experts or by comparison with a baseline. Examples include the pre-registered field experiment on document understanding \citep{incS025}, expert judgements of readability for municipal financial reports \citep{incS028}, 140 simplified court-of-accounts texts scored against a plain-language questionnaire \citep{incS042} and the evaluation of eight LLM variants for cataloguing government publications \citep{incS120}. Even here, results are task-specific: the same experiment that showed gains for documents showed a quality loss for data analysis \citep{incS025}, and the cataloguing study found inconsistent subject analysis \citep{incS120}.
+
+For \emph{citizen enquiry services}, evidence is intermediate. Many studies report offline accuracy or similarity metrics on curated question sets \citep{incS020,incS069}, and a few collect ratings from users or domain experts \citep{incS075}, but almost none report what happens after deployment, such as whether enquiries are resolved, whether citizens return to human channels, or whether certain groups are underserved. For \emph{legal, policy and rule-based work}, evidence is thinner and more exploratory: studies typically test whether models can draft, explain or check text \citep{incS083,incS092,incS127}, and the authors themselves emphasise reliability concerns. For \emph{internal productivity}, evidence is dominated by perceptions. Surveys from Korea, Vietnam, Finland, Oman, Bahrain and Dubai report readiness, acceptance and perceived benefit \citep{incS130,incS088,incS131,incS071,incS129,incS070}, whereas the studies that measure performance against a baseline are few \citep{incS025,incS103}. Perceived benefit and measured benefit have therefore rarely been observed in the same setting, and where both exist the picture is not uniformly positive.
+
+Three tensions run through the studies. The first is between \emph{speed of adoption and maturity of governance}: bottom-up use is widespread \citep{incS008}, yet guidelines, experimentation frameworks and regulatory approaches are still being formulated \citep{incS090,incS097}. The second is between \emph{performance and control}: the strongest systems on accuracy are often commercial cloud models, whereas the strongest options for data control are self-hosted models, and a few studies show that the gap can be small on bounded tasks \citep{incS063} but that it varies by task and language \citep{incS109}. The third is between \emph{efficiency and accountability}: tools that save time can also move responsibility to individual users \citep{incS113}. A government that treats these tensions as design constraints, not as obstacles to be argued away, is better placed to realise the benefits that the evidence supports.
+
+A final observation concerns the \emph{institutional setting} of the research. Studies from Asia-Pacific more often present system designs and benchmarks, many of them built on citizen hotlines, e-government portals or government data \citep{incS030,incS012,incS015}. European studies more often examine adoption, regulation and organisational conditions \citep{incS123,incS097,incS082}, and several Latin American studies evaluate administrative documents and processes \citep{incS042,incS031,incS103}. These tendencies are indicative only, because regions were coded from abstracts, but they suggest that a UAE evidence base would benefit from combining both strands: technically evaluated bilingual systems and organisationally informed adoption studies, conducted in the same entities.
+
+\section{Discussion}
+\label{sec:discussion}
+\subsection{From tool adoption to institutional capability}
+The review suggests that the public-sector LLM literature is in a transition. The first wave (2023--2024) asked whether governments \emph{could} use ChatGPT-type tools and what officials and citizens thought of them. The second wave (2025--2026) increasingly builds grounded, domain-specific and agentic systems and evaluates them on government data. What is still largely missing is a third wave that studies LLM-based services as institutions: how they change workflows, discretion, accountability chains and citizens' experience over time. Earlier AI-in-government reviews warned that technical capability alone does not produce public value \citep{wirtz2019,zuiderwijk2021}; the LLM literature reproduces that lesson, because the most consistent predictors of successful adoption in the included studies are organisational readiness, guidance and skills rather than model choice \citep{incS070,incS123,incS131}.
+
+\subsection{Efficiency evidence and the legitimacy gap}
+The benefits that are evidenced are mainly efficiency benefits in drafting, searching and triage. These gains are real and matter to administrations under workload pressure: the EPA tip-routing pipeline more than doubled routing accuracy \citep{incS053}, and the document task in the field experiment improved in both quality and speed \citep{incS025}. But the same experiment shows why efficiency evidence needs care: a data-analysis task became worse in quality, and the study found no significant time gain \citep{incS025}. Public administration is also judged on legality, fairness and trust, not only on efficiency. The literature contains very little evidence on whether LLM-assisted services treat citizens more or less equally, whether errors are caught before they affect entitlements, and whether citizens trust services more when AI is disclosed. The ethnographic finding that front-line users can be positioned as ``moral crumple zones'' \citep{incS113} is a reminder that when oversight is assumed rather than designed, accountability can quietly shift from institutions to individuals. This legitimacy gap is the main reason for the emphasis in the framework on grounding, logging, disclosure and designed oversight. It also explains why the review found accountability and transparency to be the most frequently discussed risk even though few studies tested accountability mechanisms empirically.
+
+\subsection{Choosing between grounding, fine-tuning and sovereignty}
+Practitioners deciding how to deploy an LLM face three linked choices, and the included studies offer evidence on each. On \emph{adaptation}, the retrieval-versus-fine-tuning comparison in Nepal favoured retrieval for factual consistency and robustness \citep{incS069}, while a Canadian policy-briefing study tests the opposite case, whether fine-tuning on past briefing notes beats a general model \citep{incS092}. The sensible reading is that retrieval suits fast-changing service content, whereas fine-tuning may suit stable, style-bound drafting tasks. On \emph{hosting}, the Canadian build-or-buy study suggests that a self-hosted open-weights model with ontology-aware retrieval can approach the performance of a cloud model on a bounded task, while preserving data control \citep{incS063}. This matters in the UAE, where government entities handle personal and sensitive data and where national guidance restricts the entry of confidential data into unapproved tools \citep{uaedesignai}. On \emph{model selection}, the German benchmarks show that no model dominates across performance and governance dimensions, and that energy use can differ by more than an order of magnitude \citep{incS109,incS081}. Selection therefore needs to be an explicit, documented, multi-criteria decision rather than a default to the best-known commercial model.
+
+\subsection{The evaluation problem}
+A further issue is the shelf-life of evidence. Many included studies evaluated a specific model version through a commercial interface. By the time such studies are published, the model may have been replaced, and results do not transfer reliably to newer versions \citep{bgShortLived}. For governments this means that a one-off procurement-stage evaluation is insufficient. Evaluation needs to be continuous, versioned and tied to the entity's own data and languages. Audit-ready benchmarks, in which taxonomies, retrieval indexes and predictions are traceable, offer a promising template \citep{incS106}. Local-language evaluation suites in Dutch and German \citep{incS084,incS109} show that such resources can be built with public-sector partners, and the Dutch suite explicitly expresses public-administration values as test dimensions. A comparable Arabic--English suite for UAE entities does not yet exist in the literature reviewed here.
+
+\subsection{Implications for the GCC and Arabic-speaking administrations}
+For GCC governments, the main implication is that the international evidence cannot simply be imported. The review found seven GCC-related studies, most of them adoption or readiness studies, and no included study that evaluated Arabic-language processing. Government services in the UAE operate bilingually, serve a highly diverse population and handle Arabic legal and administrative language that differs from the Modern Standard Arabic of news text and from the dialects citizens use in enquiries. The UAE's policy instruments already call for safety, bias mitigation, privacy, transparency and human oversight \citep{uaecharter,uaeethics}, and Dubai has assigned clear ownership through Chief AI Officers \citep{dubaicaio}. The gap lies in shared evaluation resources and published outcome evidence. Shared, anonymised bilingual test sets across entities would reduce duplicated effort and create a public good that individual entities cannot create alone. The Dubai-based readiness and adoption studies \citep{incS038,incS070} also suggest that the human side of adoption, which includes skills, trust and organisational support, deserves the same attention as the technical side.
+
+\subsection{Implications for research practice}
+For researchers, three practices would raise the value of the literature: reporting the model version, deployment pattern and data used in the abstract; reporting sample sizes and evaluation metrics in a form that allows comparison; and separating perceived benefits from measured outcomes. Nearly a third of included abstracts did not state a deployment pattern, and only one in ten reported a recognisable sample size, which makes evidence synthesis harder than it needs to be. Studies in this field should also state the language of evaluation data, which was named in fewer than a quarter of abstracts.
+
+\subsection{Implications for practice}
+For public managers, three messages follow. First, pilot where the evidence is strongest, which means document-heavy and enquiry-heavy tasks with bounded content, and treat analytical and decision-support tasks as higher risk until tested locally, given the mixed field-experiment result \citep{incS025}. Second, design the content layer before the model: curated service content was central to the citizen-facing systems that were evaluated best \citep{incS069,incS020}. Third, plan for people: surveys from Dubai to Korea and Finland find that readiness, motivation and organisational support condition whether officials perceive any benefit \citep{incS070,incS130,incS131}.
+
+\subsection{Implications for policy}
+For policymakers, the review points to three levers that existing UAE instruments could use without new legislation. The first is \emph{shared infrastructure}: national or emirate-level evaluation resources, such as bilingual test sets, model-selection criteria and approved deployment options, would let smaller entities benefit from evaluation work that only larger entities can currently afford. The second is \emph{reporting norms}: asking entities that run pilots to publish model version, deployment pattern, evaluation data language, sample size and measured outcomes would turn today's isolated pilots into a cumulative evidence base, and would address the reporting gaps documented in Table~\ref{tab:mmat}. The third is \emph{assurance over the model lifecycle}: because evaluations expire when models change \citep{bgShortLived}, procurement and oversight arrangements should require re-evaluation triggers and change notification, not only initial approval. These measures align with the transparency, accountability and oversight principles already stated in the UAE Charter and ethics guidance \citep{uaecharter,uaeethics}.
+
+\section{A taxonomy of LLM use in government}
+\label{sec:taxonomy}
+Figure~\ref{fig:taxonomy} organises the findings into a taxonomy with three dimensions: the \emph{government function} served (the use cases in RQ1), the \emph{technical pattern} (RQ2) and the \emph{governance controls} needed (RQ4). The taxonomy is ordered by the degree to which model output reaches citizens or affects rights: from internal drafting support, through grounded information services, to decision support in legal and regulatory work. The further an application sits along this axis, the stronger the grounding, evaluation and oversight it requires.
+
+\begin{figure}[!ht]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[every node/.style={font=\small}, cat/.style={draw, rounded corners, fill=blue!10, text width=3.6cm, align=center, minimum height=0.9cm}, item/.style={draw, rounded corners, text width=3.6cm, align=left, font=\footnotesize}]
+\node[draw, fill=blue!25, rounded corners, text width=5cm, align=center] (root) {\textbf{LLM use in government}};
+\node[cat, below left=1cm and 2.6cm of root] (f) {\textbf{Function} (RQ1)};
+\node[cat, below=1cm of root] (t) {\textbf{Technical pattern} (RQ2)};
+\node[cat, below right=1cm and 2.6cm of root] (g) {\textbf{Governance controls} (RQ4)};
+\node[item, below=0.3cm of f] {Internal drafting and productivity\\ Document processing and records\\ Citizen enquiries and navigation\\ Data and statistics access\\ Policy analysis\\ Legal and regulatory decision support};
+\node[item, below=0.3cm of t] {Direct commercial model use\\ Prompt engineering\\ Retrieval-augmented generation\\ Knowledge-graph grounding\\ Fine-tuning / domain models\\ Agentic and multi-agent workflows\\ Open-weight, on-premises};
+\node[item, below=0.3cm of g] {Use policy and data classification\\ Grounding and source citation\\ Evaluation and red-teaming\\ Human review and appeal\\ Logging and audit trails\\ Procurement and lifecycle control};
+\draw[-Stealth] (root)--(f); \draw[-Stealth] (root)--(t); \draw[-Stealth] (root)--(g);
+\draw[-Stealth, thick, black!70] ([yshift=-4.4cm]f.south west) -- node[below, font=\footnotesize]{increasing impact on citizens' rights $\Rightarrow$ stronger grounding, evaluation and oversight} ([yshift=-4.4cm]g.south east);
+\end{tikzpicture}}
+\caption{Taxonomy of LLM use in government derived from the 132 included studies.}
+\label{fig:taxonomy}
+\end{figure}
+
+\section{A governance framework for UAE and Dubai government entities}
+\label{sec:framework}
+The framework below translates the review findings into practical recommendations. It is anchored in four verified official sources: the UAE National Strategy for Artificial Intelligence 2031, whose objectives include deploying AI in government services and ensuring strong governance and effective regulation \citep{uaeaistrategy}; the UAE AI Ethics Principles and Guidelines, which are non-binding and apply to both public and private sectors \citep{uaeethics}; the UAE Charter for the Development and Use of Artificial Intelligence, whose principles include safety, mitigation of algorithmic bias, data privacy, transparency, human oversight, and governance and accountability \citep{uaecharter}; and Dubai's AI principles (ethics, security, humanity and inclusiveness) \citep{dubaiethics}, together with the Chief AI Officer roles established under the Dubai Universal Blueprint for AI \citep{dubaicaio}. Federal guidance additionally states that a named person must review and approve AI outputs, that personal or confidential data must not be entered into unapproved tools, that users should be told when they interact with AI, and that Arabic and English content generated by machines must be reviewed by fluent writers \citep{uaedesignai}. The framework is organised in five layers (Table~\ref{tab:framework}).
+
+\begin{table}[!ht]
+\centering\footnotesize
+\caption{Layered governance framework for LLM use in UAE and Dubai government entities.}
+\label{tab:framework}
+\begin{tabular}{p{2.3cm}p{6.2cm}p{2.6cm}p{2.4cm}}
+\toprule
+Layer & Recommended practice & Review evidence & Policy anchor \\
+\midrule
+1. Strategy and ownership & Chief AI Officer owns an LLM use register listing each use case, its risk tier, owner and model; align portfolio to entity strategy & Bottom-up use without oversight; experimentation as learning route & Dubai CAIO roles; UAE Strategy 2031 \\
+2. Data and sovereignty & Classify data before any LLM use; prohibit confidential or personal data in unapproved tools; prefer on-premises or UAE-hosted models for sensitive classes; anonymise before sharing & Privacy and security among top risks; few on-premises deployments & UAE Charter (privacy); federal AI guidance \\
+3. Grounding and design & Ground citizen-facing answers in curated, versioned service content (RAG or knowledge graph); show sources; tier use cases by impact on rights & Hallucination second most cited risk; grounding as main mitigation & UAE Ethics (accuracy, transparency) \\
+4. Evaluation and assurance & Bilingual Arabic--English test sets per use case; measure accuracy, consistency, fairness across groups and dialects; re-evaluate on every model change; red-team before launch & Benchmarks rarely audit-ready; findings expire with models; Arabic gap & UAE Charter (safety, bias); Dubai principles \\
+5. Oversight and accountability & Named human approver for outputs affecting rights; disclose AI interaction to citizens; log prompts, sources and approvals; provide appeal channel; include lifecycle and exit clauses in procurement & Accountability most cited concern; human oversight rarely specified & UAE Charter (oversight, accountability); Dubai ethics \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Recommendation 1: Start with a use register and risk tiers.} The review shows that use often precedes policy. Each entity's Chief AI Officer should maintain a register of LLM uses, including informal ones, and assign each to a tier: Tier~1 internal drafting with no personal data; Tier~2 grounded information to citizens; Tier~3 support to decisions affecting rights or entitlements. Controls in Table~\ref{tab:framework} should scale with the tier.
+
+\paragraph{Recommendation 2: Treat data classification as the gate.} The most practical control in the evidence is to classify content before it reaches a model, and to route sensitive classes only to approved, preferably sovereign, deployments. Automated sensitivity classification can help, but only with auditable taxonomies and provenance \citep{incS106}.
+
+\paragraph{Recommendation 3: Ground, cite and version.} Citizen-facing systems should answer only from curated service content, show the source, and keep content versioned so that any answer can be reconstructed later. For service-heavy entities such as housing, municipal or licensing authorities, this means that eligibility rules and procedures must be maintained as authoritative, machine-readable content before chatbots are scaled.
+
+\paragraph{Recommendation 4: Build Arabic-first evaluation.} Given the near-absence of Arabic evaluations, UAE entities should create small, shared bilingual test sets of real (anonymised) enquiries, including dialectal Arabic, and publish evaluation results where possible. Re-evaluation should be triggered by every model or prompt change, because findings about specific models age quickly \citep{bgShortLived}.
+
+\paragraph{Recommendation 5: Design oversight, do not assume it.} For Tier~3 uses, the human approver, the information they see, the time they have and the appeal route should be specified and tested. Logging of prompts, retrieved sources and approvals supports accountability and audit.
+
+\paragraph{Recommendation 6: Invest in people and procurement.} Readiness, training and organisational support are consistent predictors of adoption \citep{incS070,incS123}. Procurement should include evaluation rights, data-residency commitments, model-change notification and exit clauses, to limit lock-in.
+
+\subsection{Illustrative application to a citizen-service entity}
+To make the framework concrete, consider a Dubai government entity that delivers entitlement-based services to citizens, for example housing, social support or licensing. Under Layer~1, the entity's Chief AI Officer would register uses such as internal drafting of correspondence (Tier~1), a bilingual assistant that explains eligibility rules and application steps (Tier~2) and summarisation of application files for case officers (Tier~3). Under Layer~2, application files containing personal and financial data would be classified as sensitive and processed only by an approved, UAE-hosted deployment, with anonymisation before any use in development or testing \citep{incS040}. Under Layer~3, the citizen assistant would answer only from a versioned repository of approved service rules and would show the source of each answer. Under Layer~4, the entity would build a bilingual test set from anonymised historical enquiries, including dialectal Arabic, and would rerun it whenever the model, the prompt or the service rules change. Under Layer~5, summaries used by case officers would be marked as machine-generated, the case officer would remain the named decision-maker, the prompts, retrieved sources and approvals would be logged, and citizens would retain the existing appeal channel. None of these steps requires new legislation; each operationalises principles already present in the UAE Charter and the UAE and Dubai ethics guidance \citep{uaecharter,uaeethics,dubaiethics}.
+
+\section{Research agenda}
+\label{sec:agenda}
+Six priorities follow from the gaps identified.
+\begin{enumerate}
+\item \textbf{Arabic and multilingual evaluation.} Benchmarks and field studies of LLMs on Arabic administrative language, dialectal citizen queries and bilingual services are urgently needed; the review found no included study that evaluated Arabic.
+\item \textbf{Outcome-based field studies.} Quasi-experimental and longitudinal designs that measure resolution time, error rates, complaints, equity and trust in live services, rather than perceived usefulness alone.
+\item \textbf{Human oversight as an object of study.} Experiments on how officials review model outputs, how automation bias develops and what interface and workload conditions make oversight meaningful.
+\item \textbf{Model-lifecycle accountability.} Methods for keeping evaluations valid as models change, including versioned evaluation, provenance and audit-ready benchmarks.
+\item \textbf{Sovereign and open-weight deployment.} Comparative studies of cost, performance and risk between commercial cloud services and on-premises or national models in government settings.
+\item \textbf{Equity and bias across groups.} Tests of whether LLM-based services perform equally for different language groups, nationalities, ages and people of determination.
+\end{enumerate}
+
+\section{Limitations and threats to validity}
+\label{sec:limits}
+Several limitations qualify the findings. First, the protocol was not pre-registered. Second, title/abstract screening and coding were performed by a single screener using transparent, rule-assisted decisions, and no inter-rater agreement statistic has been computed. This is a threat to validity because individual screening can miss relevant studies or misclassify borderline ones. As a recommended and planned verification step, an independent dual-screener audit should be carried out on a random sample (for example 20\% of the 436 screened records) by a second reviewer, with agreement reported and disagreements resolved; this has not yet been done. All rules, raw records and decisions are released so that others can re-screen the records. Third, eligibility and appraisal were based on bibliographic records and abstracts rather than systematic full-text reading, so some studies may be misclassified and the appraisal reflects reporting quality more than methodological rigour. Fourth, Scopus and Web of Science were not queried directly; coverage relied on open indexes, which may miss some items and may include some lower-quality outlets. Fifth, the title-based automation rule improves precision but may have excluded relevant studies that do not name both concepts in the title. Sixth, records without abstracts (69) and non-English records (17) were excluded, which probably under-represents Arabic, Chinese and other non-English literature; at least four of the seven records found only in Crossref, all without abstracts, look relevant by title and would be priority items for full-text retrieval. Seventh, the final manual relevance check was done by one reader on titles and abstracts, so borderline judgements (for example, whether a study of GenAI use by researchers on government data counts as government use) may differ for another reader; every exclusion and its reason is recorded for scrutiny. Eighth, the thematic and descriptive coding of use cases, risks, deployment and region is keyword-assisted and abstract-based, so counts are indicative rather than exact. Ninth, region was coded from study setting or, where absent, author affiliation, which can misplace international collaborations. Tenth, the field is moving quickly; studies published after 11 December 2026 are not covered.
+
+\section{Conclusion}
+\label{sec:conclusion}
+LLM use in government has moved from novelty to routine in under four years. This review of 132 studies shows a literature that is rich in system designs and adoption surveys but thin in field evidence on outcomes, explicit human-oversight design and non-English, particularly Arabic, evaluation. The dominant benefits are efficiency gains in document-heavy and enquiry-heavy work; the dominant risks are accountability, accuracy and privacy. For UAE and Dubai government entities, the existing national and emirate-level policy instruments already set the right principles. The practical task is to turn them into use registers, data-classification gates, grounded and versioned service content, Arabic-first evaluation and designed oversight. Doing so would also allow UAE entities to contribute the Arabic-language, outcome-based evidence that the international literature currently lacks.
+
+\section*{Declarations}
+\paragraph{CRediT authorship contribution statement} \textbf{Khaled Almi'ani:} Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Visualization, Writing -- original draft, Writing -- review \& editing, Project administration.
+\paragraph{Funding} This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+\paragraph{Declaration of competing interest} The author declares that he has no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper. For transparency, the author also holds a part-time position at the Mohammed Bin Rashid Housing Establishment, Dubai; this review used only published literature and public official documents, and the views expressed are the author's own.
+\paragraph{Ethics statement} This study is a secondary literature review of published studies and public documents. It involved no human participants, no personal data and no animal subjects, so ethical approval and informed consent were not required.
+\paragraph{Data and code availability} The search, screening and analysis scripts, the raw search outputs (JSON), search logs with timestamps, the title/abstract screening log, eligibility decisions, manual-review exclusions with reasons, and the extraction sheet for the 132 included studies are openly available at \url{https://github.com/papersC/llm-government-review} (MIT licence). Re-running the live searches later will return different records because the indexes change; the saved raw files reproduce all reported counts.
+\paragraph{Declaration of generative AI and AI-assisted technologies in the writing process} During the preparation of this work the author used Grok Bot, an AI research-writing assistant, to help write retrieval, screening and analysis scripts and to draft and edit text. After using this tool, the author reviewed and edited the content as needed and takes full responsibility for the content of the publication.
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{refs,included}
+
+\appendix
+\section{PRISMA 2020 checklist}
+\label{app:prisma}
+{\footnotesize
+\begin{longtable}{p{0.6cm}p{3.2cm}p{8.4cm}}
+\toprule
+Item & Topic & Where reported \\
+\midrule\endhead
+1 & Title & Title identifies the report as a systematic review \\
+2 & Abstract & Structured summary in Abstract \\
+3 & Rationale & Section~\ref{sec:intro} \\
+4 & Objectives & RQ1--RQ5, Section~\ref{sec:intro} \\
+5 & Eligibility criteria & Section~\ref{sec:method} (Eligibility criteria) \\
+6 & Information sources & Section~\ref{sec:method}; searched 11 December 2026 \\
+7 & Search strategy & Exact strings in Section~\ref{sec:method}; scripts released \\
+8 & Selection process & Section~\ref{sec:method} (single reviewer, rule-assisted, with manual re-reading of all candidates) \\
+9 & Data collection process & Section~\ref{sec:method} (Data items and extraction) \\
+10a/b & Data items & Section~\ref{sec:method}; extraction sheet released \\
+11 & Study risk of bias assessment & MMAT-style appraisal, Section~\ref{sec:method} \\
+12 & Effect measures & Not applicable (no meta-analysis) \\
+13a--f & Synthesis methods & Descriptive and thematic synthesis, Section~\ref{sec:method} \\
+14 & Reporting bias assessment & Not formally assessed; discussed in Section~\ref{sec:limits} \\
+15 & Certainty assessment & Not applicable (no pooled effects); evidence strength discussed in Section~\ref{sec:thematic} \\
+16a & Study selection & Figure~\ref{fig:prisma} \\
+16b & Excluded studies & Reason codes in Figure~\ref{fig:prisma}; full list in released CSV \\
+17 & Study characteristics & \ref{app:studies}; extraction sheet \\
+18 & Risk of bias in studies & Table~\ref{tab:mmat} \\
+19 & Results of individual studies & \ref{app:studies}; extraction sheet \\
+20a--d & Results of syntheses & Sections~\ref{sec:results}--\ref{sec:thematic} \\
+21 & Reporting biases & Not assessed \\
+22 & Certainty of evidence & Discussed qualitatively in Section~\ref{sec:thematic} \\
+23a--d & Discussion & Sections~\ref{sec:taxonomy}--\ref{sec:limits} \\
+24a--c & Registration and protocol & Not registered (Section~\ref{sec:limits}) \\
+25 & Support & Declarations (Funding) \\
+26 & Competing interests & Declarations \\
+27 & Availability of data, code and other materials & Declarations (Data availability) \\
+\bottomrule
+\end{longtable}}
+
+\section{Included studies}
+\label{app:studies}
+Use-case codes: CS citizen services and chatbots; PD policy analysis and drafting; DP document processing; LR legal and regulatory; IP internal productivity; PF procurement, finance and tax; PS public safety and emergency; UT urban and transport; HS health and social services; OD open data and statistics. Score: MMAT-style reporting score (0--5).
+{\scriptsize
+\begin{longtable}{p{0.7cm}p{3.0cm}p{0.6cm}p{2.3cm}p{3.2cm}p{0.6cm}}
+\toprule
+ID & First author & Year & Region & Use cases & Score \\
+\midrule\endhead
+S001 & Fang \cite{incS001} & 2023 & Asia-Pacific & CS,IP & 2 \\
+S002 & Yang \cite{incS002} & 2023 & Asia-Pacific & DP,IP & 3 \\
+S003 & Kone \cite{incS003} & 2024 & Multi-region & -- & 3 \\
+S004 & Trust \cite{incS004} & 2024 & Europe & CS,DP & 1 \\
+S005 & Papageorgiou \cite{incS005} & 2024 & Europe & CS,PD & 4 \\
+S006 & Lee \cite{incS006} & 2024 & Asia-Pacific & CS & 3 \\
+S007 & Giraldi \cite{incS007} & 2024 & Europe & IP,OD & 4 \\
+S008 & Bright \cite{incS008} & 2024 & Europe & DP,IP,PS & 2 \\
+S009 & Lee \cite{incS009} & 2024 & Not determinable & DP,IP,OD & 3 \\
+S010 & Yun \cite{incS010} & 2024 & Asia-Pacific & CS,DP & 5 \\
+S011 & Han \cite{incS011} & 2024 & Asia-Pacific & CS,PD,DP & 3 \\
+S012 & Febrian \cite{incS012} & 2024 & Asia-Pacific & PD,OD & 4 \\
+S013 & Musumeci \cite{incS013} & 2024 & Europe & DP & 1 \\
+S014 & Goher \cite{incS014} & 2024 & GCC & CS,IP & 3 \\
+S015 & P \cite{incS015} & 2024 & Asia-Pacific & CS,DP & 3 \\
+S016 & Svärd \cite{incS016} & 2024 & Europe & CS,DP & 4 \\
+S017 & Luca \cite{incS017} & 2024 & Europe & CS,PD,IP,UT & 3 \\
+S018 & Pandey \cite{incS018} & 2024 & Asia-Pacific & OD & 3 \\
+S019 & Noonpakdee \cite{incS019} & 2024 & Asia-Pacific & CS,PD,IP,OD & 2 \\
+S020 & Syahidi \cite{incS020} & 2025 & Asia-Pacific & CS,PF,HS & 3 \\
+S021 & teng \cite{incS021} & 2025 & Asia-Pacific & -- & 3 \\
+S022 & Teng \cite{incS022} & 2025 & Asia-Pacific & DP & 3 \\
+S023 & Oliveira \cite{incS023} & 2025 & Latin America & CS,LR,IP,UT & 1 \\
+S024 & Tovkun \cite{incS024} & 2025 & Other & DP,PF & 2 \\
+S025 & Fitzpatrick \cite{incS025} & 2025 & Europe & DP,IP & 2 \\
+S026 & Gupta \cite{incS026} & 2025 & Multi-region & DP,IP & 2 \\
+S027 & Anonymus \cite{incS027} & 2025 & Latin America & IP & 3 \\
+S028 & Albuquerque \cite{incS028} & 2025 & Europe & PD,DP,PF & 2 \\
+S029 & Willems \cite{incS029} & 2025 & Multi-region & CS,DP,PS & 2 \\
+S030 & Gong \cite{incS030} & 2025 & Asia-Pacific & CS,DP,IP & 4 \\
+S031 & Ramos \cite{incS031} & 2025 & Latin America & PD,LR & 3 \\
+S032 & Swart \cite{incS032} & 2025 & Europe & CS,DP & 3 \\
+S033 & Yadava \cite{incS033} & 2025 & Asia-Pacific & LR,IP,PF,UT & 2 \\
+S034 & RAMLI \cite{incS034} & 2025 & Asia-Pacific & DP,LR,IP & 3 \\
+S035 & Kano \cite{incS035} & 2025 & Asia-Pacific & DP,IP & 3 \\
+S036 & Liu \cite{incS036} & 2025 & North America & -- & 3 \\
+S037 & Lovari \cite{incS037} & 2025 & Europe & CS,DP & 4 \\
+S038 & Shaer \cite{incS038} & 2025 & GCC & IP & 1 \\
+S039 & Erturk \cite{incS039} & 2025 & Asia-Pacific & IP & 4 \\
+S040 & Staalduine \cite{incS040} & 2025 & Europe & DP,IP & 4 \\
+S041 & Silva \cite{incS041} & 2025 & Latin America & IP & 3 \\
+S042 & Alves \cite{incS042} & 2025 & Latin America & DP,LR & 3 \\
+S043 & Blix \cite{incS043} & 2025 & Europe & IP & 4 \\
+S044 & Huang \cite{incS044} & 2025 & Asia-Pacific & PD,DP,IP & 4 \\
+S045 & Sumriddetchkajorn \cite{incS045} & 2025 & Asia-Pacific & DP,IP,UT & 2 \\
+S046 & Ryu \cite{incS046} & 2025 & Multi-region & CS,LR & 3 \\
+S047 & Goyal \cite{incS047} & 2025 & Asia-Pacific & CS,DP & 1 \\
+S048 & Masaki \cite{incS048} & 2025 & Asia-Pacific & CS,DP,LR & 3 \\
+S049 & Marcacini \cite{incS049} & 2025 & Latin America & DP,LR & 3 \\
+S050 & Alamsyah \cite{incS050} & 2025 & Asia-Pacific & CS,PD,DP & 4 \\
+S051 & Kano \cite{incS051} & 2025 & Asia-Pacific & DP,IP & 2 \\
+S052 & Kleiman \cite{incS052} & 2025 & Latin America & CS,IP & 4 \\
+S053 & Majumder \cite{incS053} & 2025 & North America & CS,IP & 3 \\
+S054 & Lubis \cite{incS054} & 2025 & Asia-Pacific & -- & 3 \\
+S055 & Mastrogiovanni \cite{incS055} & 2025 & Multi-region & CS,PD,IP,PF,UT & 4 \\
+S056 & Babad \cite{incS056} & 2025 & North America & PD,DP & 2 \\
+S057 & Zheng \cite{incS057} & 2025 & Asia-Pacific & CS,DP,UT & 3 \\
+S058 & Wen \cite{incS058} & 2025 & Asia-Pacific & CS,PS & 2 \\
+S059 & Vandrovec \cite{incS059} & 2025 & North America & IP & 1 \\
+S060 & Lee \cite{incS060} & 2025 & Asia-Pacific & PF,HS & 2 \\
+S061 & Kim \cite{incS061} & 2025 & Asia-Pacific & LR,IP & 4 \\
+S062 & Kaur \cite{incS062} & 2025 & Asia-Pacific & OD & 2 \\
+S063 & Sohi \cite{incS063} & 2026 & North America & DP,IP & 2 \\
+S064 & Roopa \cite{incS064} & 2026 & Asia-Pacific & DP,LR,PS,HS & 3 \\
+S065 & Tian \cite{incS065} & 2026 & Not determinable & UT & 3 \\
+S066 & Jonathan \cite{incS066} & 2026 & Africa & CS,DP,LR & 2 \\
+S067 & Yang \cite{incS067} & 2026 & Asia-Pacific & PD,DP & 2 \\
+S068 & Nur \cite{incS068} & 2026 & Asia-Pacific & CS & 5 \\
+S069 & Paudel \cite{incS069} & 2026 & Not determinable & CS,DP & 3 \\
+S070 & Blaique \cite{incS070} & 2026 & GCC & PD,IP & 3 \\
+S071 & Barham \cite{incS071} & 2026 & GCC & IP,OD & 5 \\
+S072 & Phonsupharak \cite{incS072} & 2026 & Asia-Pacific & DP,IP & 2 \\
+S073 & Siougioudi \cite{incS073} & 2026 & Europe & -- & 3 \\
+S074 & Jain \cite{incS074} & 2026 & Asia-Pacific & CS,PD,DP,HS & 4 \\
+S075 & Rachakum \cite{incS075} & 2026 & Asia-Pacific & CS,OD & 2 \\
+S076 & Rustamov \cite{incS076} & 2026 & Other & CS,DP,PF & 3 \\
+S077 & Noh \cite{incS077} & 2026 & Asia-Pacific & DP,PF & 2 \\
+S078 & Shareef \cite{incS078} & 2026 & Asia-Pacific & PD,PS,UT & 4 \\
+S079 & Bahadi \cite{incS079} & 2026 & Not determinable & CS,DP & 4 \\
+S080 & Sayyidah \cite{incS080} & 2026 & Asia-Pacific & IP,OD & 5 \\
+S081 & Dalerci \cite{incS081} & 2026 & Europe & -- & 4 \\
+S082 & Stübi \cite{incS082} & 2026 & Europe & LR,IP & 3 \\
+S083 & Bos \cite{incS083} & 2026 & Europe & CS,LR,PF,HS & 2 \\
+S084 & Samson \cite{incS084} & 2026 & Europe & CS,PD & 2 \\
+S085 & Erokhin \cite{incS085} & 2026 & Not determinable & CS,DP,PF,PS & 3 \\
+S086 & Kumar \cite{incS086} & 2026 & Not determinable & DP & 1 \\
+S087 & Gao \cite{incS087} & 2026 & Europe & DP,LR,PF & 2 \\
+S088 & Duy \cite{incS088} & 2026 & Asia-Pacific & DP,IP & 5 \\
+S089 & Strand \cite{incS089} & 2026 & Europe & IP & 4 \\
+S090 & OECD \cite{incS090} & 2026 & Not determinable & LR,IP & 4 \\
+S091 & Duy \cite{incS091} & 2026 & Asia-Pacific & IP,PF & 3 \\
+S092 & Nzobonimpa \cite{incS092} & 2026 & North America & PD,LR & 2 \\
+S093 & Patle \cite{incS093} & 2026 & Asia-Pacific & CS,DP & 1 \\
+S094 & Hatam \cite{incS094} & 2026 & Asia-Pacific & PD,IP,PF & 4 \\
+S095 & Frieri \cite{incS095} & 2026 & Europe & DP,LR,IP & 0 \\
+S096 & Liu \cite{incS096} & 2026 & Asia-Pacific & CS & 3 \\
+S097 & N \cite{incS097} & 2026 & Europe & IP & 2 \\
+S098 & Santos \cite{incS098} & 2026 & Europe & DP,LR,PF & 2 \\
+S099 & Dorobanu \cite{incS099} & 2026 & Europe & CS & 3 \\
+S100 & Ghasemizade \cite{incS100} & 2026 & Not determinable & PD,DP,LR & 2 \\
+S101 & Bellamy \cite{incS101} & 2026 & Not determinable & CS,PD,DP,LR,IP & 4 \\
+S102 & Lindner \cite{incS102} & 2026 & Europe & -- & 2 \\
+S103 & Saavedra \cite{incS103} & 2026 & Latin America & IP,PF & 4 \\
+S104 & Rodríguez \cite{incS104} & 2026 & Asia-Pacific & PD,DP,LR,IP & 2 \\
+S105 & Runtal \cite{incS105} & 2026 & Other & LR & 4 \\
+S106 & Darmaki \cite{incS106} & 2026 & GCC & DP,LR,PF & 4 \\
+S107 & Bai \cite{incS107} & 2026 & Asia-Pacific & CS,LR,PF & 3 \\
+S108 & Suryadi \cite{incS108} & 2026 & Asia-Pacific & DP & 2 \\
+S109 & Dalerci \cite{incS109} & 2026 & Europe & CS,DP,OD & 2 \\
+S110 & Rahman \cite{incS110} & 2026 & Asia-Pacific & IP & 3 \\
+S111 & Siebenmann \cite{incS111} & 2026 & Multi-region & CS,PF,OD & 3 \\
+S112 & Nuviadenu \cite{incS112} & 2026 & Africa & DP,PF,OD & 4 \\
+S113 & Choroszewicz \cite{incS113} & 2026 & Europe & -- & 3 \\
+S114 & Aulakh \cite{incS114} & 2026 & Europe & DP & 2 \\
+S115 & Silva \cite{incS115} & 2026 & Latin America & CS,DP,LR,IP & 3 \\
+S116 & Kozachek \cite{incS116} & 2026 & Europe & DP,IP,PF & 0 \\
+S117 & Xu \cite{incS117} & 2026 & Asia-Pacific & CS,DP,IP & 3 \\
+S118 & Wang \cite{incS118} & 2026 & Asia-Pacific & DP,LR,UT & 4 \\
+S119 & Lamchek \cite{incS119} & 2026 & Asia-Pacific & CS & 4 \\
+S120 & Heng \cite{incS120} & 2026 & North America & DP & 3 \\
+S121 & Johanovský \cite{incS121} & 2026 & Europe & CS,DP & 2 \\
+S122 & Alyileili \cite{incS122} & 2026 & GCC & CS,IP & 4 \\
+S123 & Mikalef \cite{incS123} & 2026 & Europe & DP,IP & 4 \\
+S124 & Yang \cite{incS124} & 2026 & Asia-Pacific & LR,OD & 3 \\
+S125 & Moon \cite{incS125} & 2026 & North America & HS & 1 \\
+S126 & Lu \cite{incS126} & 2026 & Asia-Pacific & PD,IP & 4 \\
+S127 & Montero \cite{incS127} & 2026 & Latin America & DP,LR & 4 \\
+S128 & Marques \cite{incS128} & 2026 & Latin America & DP & 2 \\
+S129 & Alharoon \cite{incS129} & 2026 & GCC & IP & 4 \\
+S130 & Choi \cite{incS130} & 2026 & Asia-Pacific & IP & 3 \\
+S131 & Pulkkinen \cite{incS131} & 2026 & Europe & IP,UT & 4 \\
+S132 & Termignon \cite{incS132} & 2026 & Europe & DP & 2 \\
+\bottomrule
+\end{longtable}}
+\end{document}

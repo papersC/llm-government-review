@@ -1,0 +1,8 @@
+*.aux
+*.log
+*.out
+*.blg
+*.spl
+__pycache__/
+overleaf/
+_unreviewed.csv

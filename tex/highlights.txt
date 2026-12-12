@@ -1,0 +1,5 @@
+132 studies of LLMs in government synthesised under PRISMA 2020
+Document work and citizen Q&A dominate; field outcome evidence is scarce
+No included study evaluates Arabic-language LLM use in government
+Accountability, hallucination and privacy are the main reported risks
+Five-layer governance framework for UAE and Dubai government entities

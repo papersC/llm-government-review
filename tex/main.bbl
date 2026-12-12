@@ -1,0 +1,1509 @@
+\begin{thebibliography}{147}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\href}[2]{#2}
+\providecommand{\path}[1]{#1}
+\providecommand{\DOIprefix}{doi:}
+\providecommand{\ArXivprefix}{arXiv:}
+\providecommand{\URLprefix}{URL: }
+\providecommand{\Pubmedprefix}{pmid:}
+\providecommand{\doi}[1]{\href{http://dx.doi.org/#1}{\path{#1}}}
+\providecommand{\Pubmed}[1]{\href{pmid:#1}{\path{#1}}}
+\providecommand{\bibinfo}[2]{#2}
+\ifx\xfnm\relax \def\xfnm[#1]{\unskip,\space#1}\fi
+%Type = Misc
+\bibitem[{{1 P.Rahul 2B.Sneha 3 S.Akhil 4 S.Nivedith 5Mr.Bulagonda Bharath
+  Kumar}(2026)}]{incS086}
+\bibinfo{author}{{1 P.Rahul 2B.Sneha 3 S.Akhil 4 S.Nivedith 5Mr.Bulagonda
+  Bharath Kumar}}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{GENERATIVE AI AGENTS FOR MULTILINGUAL ACCESS TO
+  GOVERNMENT AND COMMUNITY SERVICES}}.
+\newblock \bibinfo{howpublished}{International Journal of Data Science and IoT
+  Management System}.
+\newblock \URLprefix \url{https://openalex.org/W7217305020}.
+%Type = Misc
+\bibitem[{Alamsyah and Aryfiyanto(2025)}]{incS050}
+\bibinfo{author}{Alamsyah, A.}, \bibinfo{author}{Aryfiyanto, H.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Leveraging Generative AI for Public Service
+  Innovation: A Path to Smart Government in Indonesia}}.
+\newblock \bibinfo{howpublished}{Digital Government Research and Practice}.
+\newblock \URLprefix \url{https://doi.org/10.1145/3761820},
+  \DOIprefix\doi{10.1145/3761820}.
+%Type = Misc
+\bibitem[{Albuquerque and dos Santos(2025)}]{incS028}
+\bibinfo{author}{Albuquerque, F.}, \bibinfo{author}{dos Santos, P.G.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Can ChatGPT improve the readability of financial
+  reporting by the public sector entities? The case of Lisbon municipality}}.
+\newblock \bibinfo{howpublished}{Cogent Social Sciences}.
+\newblock \URLprefix \url{https://doi.org/10.1080/23311886.2025.2524004},
+  \DOIprefix\doi{10.1080/23311886.2025.2524004}.
+%Type = Misc
+\bibitem[{Alharoon and Aldhmour(2026)}]{incS129}
+\bibinfo{author}{Alharoon, S.}, \bibinfo{author}{Aldhmour, F.M.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{What are the challenges facing the use of ChatGPT in
+  the Bahrain public sector?}}
+\newblock \bibinfo{howpublished}{Social Sciences \& Humanities Open}.
+\newblock \URLprefix \url{https://doi.org/10.1016/j.ssaho.2025.102388},
+  \DOIprefix\doi{10.1016/j.ssaho.2025.102388}.
+%Type = Misc
+\bibitem[{Alyileili and Opoku(2026)}]{incS122}
+\bibinfo{author}{Alyileili, M.}, \bibinfo{author}{Opoku, A.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Sustainable and Inclusive AI Governance in Municipal
+  Self-Service Systems: Ethical, Smart-Government, and Generative AI
+  Perspectives}}.
+\newblock \bibinfo{howpublished}{Sustainability}.
+\newblock \URLprefix \url{https://doi.org/10.3390/su18020849},
+  \DOIprefix\doi{10.3390/su18020849}.
+%Type = Misc
+\bibitem[{Anonymus et~al.(2025)Anonymus, Accioly, Valença, Nogueira, Morais,
+  Oliveira and Gomes}]{incS027}
+\bibinfo{author}{Anonymus}, \bibinfo{author}{Accioly, L.},
+  \bibinfo{author}{Valença, G.}, \bibinfo{author}{Nogueira, S.},
+  \bibinfo{author}{Morais, A.C.}, \bibinfo{author}{Oliveira, A.G.},
+  \bibinfo{author}{Gomes, S.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Automating Test Design Using LLM: Results from an
+  Empirical Study on the Public Sector}}.
+\newblock \bibinfo{howpublished}{Annual International Conference on Digital
+  Government Research}.
+\newblock \URLprefix \url{https://doi.org/10.59490/dgo.2025.1025},
+  \DOIprefix\doi{10.59490/dgo.2025.1025}.
+%Type = Misc
+\bibitem[{Aulakh and Baqeri(2026)}]{incS114}
+\bibinfo{author}{Aulakh, G.S.}, \bibinfo{author}{Baqeri, M.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Prompt and Model Evaluation for LLM-Based
+  Information Extraction in the Public Sector: A Consensus-Reference
+  Approach}}.
+\newblock \bibinfo{howpublished}{NVA (Nasjonalt vitenarkiv)}.
+\newblock \URLprefix \url{https://openalex.org/W7238612809}.
+%Type = Misc
+\bibitem[{Babad and Chun(2025)}]{incS056}
+\bibinfo{author}{Babad, T.}, \bibinfo{author}{Chun, S.A.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Public Opinion Classification on Government Policy
+  Using Social Media: An Exploration of ChatGPTs Capabilities and
+  Limitations}}.
+\newblock \bibinfo{howpublished}{Proceedings of the ... International Florida
+  Artificial Intelligence Research Society Conference}.
+\newblock \URLprefix \url{https://doi.org/10.32473/flairs.38.1.138905},
+  \DOIprefix\doi{10.32473/flairs.38.1.138905}.
+%Type = Misc
+\bibitem[{Bahadi(2026)}]{incS079}
+\bibinfo{author}{Bahadi, H.A.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Evaluating Government Website Readiness for
+  Generative AI Search Engines: A Framework and Empirical Assessment}}.
+\newblock \bibinfo{howpublished}{International Journal of Advanced Computer
+  Science and Applications}.
+\newblock \URLprefix \url{https://doi.org/10.14569/ijacsa.2026.0170808},
+  \DOIprefix\doi{10.14569/ijacsa.2026.0170808}.
+%Type = Misc
+\bibitem[{Bai et~al.(2026)Bai, Ai, Gong, Luo and Shao}]{incS107}
+\bibinfo{author}{Bai, Z.}, \bibinfo{author}{Ai, S.}, \bibinfo{author}{Gong,
+  Q.}, \bibinfo{author}{Luo, D.}, \bibinfo{author}{Shao, T.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Multi-Agent Evaluation Framework for Government
+  Affairs Large Language Models: A Case Study on Government Service Hotline
+  Scenarios}}.
+\newblock \bibinfo{howpublished}{Indexed record}.
+\newblock \URLprefix \url{https://doi.org/10.2139/ssrn.7315096},
+  \DOIprefix\doi{10.2139/ssrn.7315096}.
+%Type = Misc
+\bibitem[{Barham et~al.(2026)Barham, Abugohar and Hamid}]{incS071}
+\bibinfo{author}{Barham, F.}, \bibinfo{author}{Abugohar, M.A.},
+  \bibinfo{author}{Hamid, A.B.A.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Assessing the Fusion of ChatGPT into Employee
+  Retention: Effectiveness and Limitations in the Omani Public Sector}}.
+\newblock \bibinfo{howpublished}{Journal of Business and Management Studies}.
+\newblock \URLprefix \url{https://doi.org/10.32996/jbms.2026.8.6.3},
+  \DOIprefix\doi{10.32996/jbms.2026.8.6.3}.
+%Type = Misc
+\bibitem[{Bellamy et~al.(2026)Bellamy, Russo and Grayson}]{incS101}
+\bibinfo{author}{Bellamy, A.}, \bibinfo{author}{Russo, A.},
+  \bibinfo{author}{Grayson, A.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Large Language Models for Public Governance Text
+  Analytics: Applications and Challenges}}.
+\newblock \bibinfo{howpublished}{SOCIAL AND MANAGEMENT SCIENCES RESEARCH
+  JOURNAL}.
+\newblock \URLprefix \url{https://doi.org/10.66238/smsrj.v4i1.40},
+  \DOIprefix\doi{10.66238/smsrj.v4i1.40}.
+%Type = Misc
+\bibitem[{Blaique et~al.(2026)Blaique, Kertechian and Farah}]{incS070}
+\bibinfo{author}{Blaique, L.}, \bibinfo{author}{Kertechian, K.S.},
+  \bibinfo{author}{Farah, A.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Assessing employees' readiness for AI: the case of
+  ChatGPT in the Dubai Government}}.
+\newblock \bibinfo{howpublished}{International Journal of Public Sector
+  Management}.
+\newblock \URLprefix \url{https://doi.org/10.1108/ijpsm-08-2025-0376},
+  \DOIprefix\doi{10.1108/ijpsm-08-2025-0376}.
+%Type = Misc
+\bibitem[{Blix and Crivellari(2025)}]{incS043}
+\bibinfo{author}{Blix, E.J.}, \bibinfo{author}{Crivellari, I.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Generative AI for Reducing Language and
+  Administrative Barriers for Immigrants in Public Services}}.
+\newblock \bibinfo{howpublished}{Norsk IKT-konferanse for forskning og
+  utdanning}.
+\newblock \URLprefix \url{https://doi.org/10.5324/c6kryq71},
+  \DOIprefix\doi{10.5324/c6kryq71}.
+%Type = Misc
+\bibitem[{Bos et~al.(2026)Bos, Schuth and Chen}]{incS083}
+\bibinfo{author}{Bos, F.M.J.}, \bibinfo{author}{Schuth, A.},
+  \bibinfo{author}{Chen, J.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{From Rules as Executed to Citizen Explanation:
+  Evaluating LLM-Generated Explanations in Rule-Based Government Systems}}.
+\newblock \bibinfo{howpublished}{Frontiers in artificial intelligence and
+  applications}.
+\newblock \URLprefix \url{https://doi.org/10.3233/faia261381},
+  \DOIprefix\doi{10.3233/faia261381}.
+%Type = Article
+\bibitem[{Braun and Clarke(2006)}]{braun2006}
+\bibinfo{author}{Braun, V.}, \bibinfo{author}{Clarke, V.},
+  \bibinfo{year}{2006}.
+\newblock \bibinfo{title}{Using thematic analysis in psychology}.
+\newblock \bibinfo{journal}{Qualitative Research in Psychology}
+  \bibinfo{volume}{3}, \bibinfo{pages}{77--101}.
+\newblock \DOIprefix\doi{10.1191/1478088706qp063oa}.
+%Type = Misc
+\bibitem[{Bright et~al.(2024)Bright, Enock, Esnaashari, Francis, Hashem and
+  Morgan}]{incS008}
+\bibinfo{author}{Bright, J.}, \bibinfo{author}{Enock, F.E.},
+  \bibinfo{author}{Esnaashari, S.}, \bibinfo{author}{Francis, J.},
+  \bibinfo{author}{Hashem, Y.}, \bibinfo{author}{Morgan, D.},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{Generative AI is already widespread in the public
+  sector}}.
+\newblock \bibinfo{howpublished}{arXiv}.
+\newblock \URLprefix \url{2401.01291v1}.
+%Type = Misc
+\bibitem[{de~Castro~Oliveira et~al.(2025)de~Castro~Oliveira, Rufino, Levcovitz,
+  Utino, Lobato, Turine, Rezende, Junior et~al.}]{incS023}
+\bibinfo{author}{de~Castro~Oliveira, J.V.}, \bibinfo{author}{Rufino, N.},
+  \bibinfo{author}{Levcovitz, S.}, \bibinfo{author}{Utino, M.Y.R.},
+  \bibinfo{author}{Lobato, F.}, \bibinfo{author}{Turine, M.},
+  \bibinfo{author}{Rezende, S.}, \bibinfo{author}{Junior, A.F.L.J.}, et~al.,
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Agents4Gov: Privacy-Preserving Web Agents Using Open
+  LLMs for Public Sector Tasks}}.
+\newblock \bibinfo{howpublished}{Indexed record}.
+\newblock \URLprefix \url{https://doi.org/10.5753/eniac.2025.13911},
+  \DOIprefix\doi{10.5753/eniac.2025.13911}.
+%Type = Misc
+\bibitem[{Choi et~al.(2026)Choi, Sung and Lee}]{incS130}
+\bibinfo{author}{Choi, S.}, \bibinfo{author}{Sung, W.}, \bibinfo{author}{Lee,
+  J.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Who Perceives Work Performance Improvements from
+  Generative AI Use in Government, Early-Stage Diffusion? Exploring the Roles
+  of Organizational Power and Motivation on Work Performance}}.
+\newblock \bibinfo{howpublished}{Public Organization Review}.
+\newblock \URLprefix \url{https://doi.org/10.1007/s11115-026-01060-x},
+  \DOIprefix\doi{10.1007/s11115-026-01060-x}.
+%Type = Misc
+\bibitem[{Choroszewicz(2026)}]{incS113}
+\bibinfo{author}{Choroszewicz, M.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Positioning public sector practitioners as moral
+  crumple zones: Mechanisms in the early use of generative AI work support
+  tools}}.
+\newblock \bibinfo{howpublished}{Government Information Quarterly}.
+\newblock \URLprefix \url{https://doi.org/10.1016/j.giq.2026.102128},
+  \DOIprefix\doi{10.1016/j.giq.2026.102128}.
+%Type = Misc
+\bibitem[{Dalerci et~al.(2026a)Dalerci, Michael, Schaefer and
+  Weinland}]{incS081}
+\bibinfo{author}{Dalerci, C.}, \bibinfo{author}{Michael, T.},
+  \bibinfo{author}{Schaefer, R.}, \bibinfo{author}{Weinland, D.},
+  \bibinfo{year}{2026}a.
+\newblock \bibinfo{title}{{From Global Benchmarks to Local Evaluations:
+  Benchmarking LLMs for the German Public Sector}}.
+\newblock \bibinfo{howpublished}{arXiv}.
+\newblock \URLprefix \url{https://doi.org/10.48550/arxiv.2608.17827},
+  \DOIprefix\doi{10.48550/arxiv.2608.17827}.
+%Type = Misc
+\bibitem[{Dalerci et~al.(2026b)Dalerci, Michael, Schaefer and
+  Weinland}]{incS109}
+\bibinfo{author}{Dalerci, C.}, \bibinfo{author}{Michael, T.},
+  \bibinfo{author}{Schaefer, R.}, \bibinfo{author}{Weinland, D.},
+  \bibinfo{year}{2026}b.
+\newblock \bibinfo{title}{{MÖVE: A Holistic LLM Benchmark for the German
+  Public Sector}}.
+\newblock \bibinfo{howpublished}{arXiv}.
+\newblock \URLprefix \url{https://doi.org/10.48550/arxiv.2606.13111},
+  \DOIprefix\doi{10.48550/arxiv.2606.13111}.
+%Type = Misc
+\bibitem[{Darmaki et~al.(2026)Darmaki, Martino, Yeun and Hammadi}]{incS106}
+\bibinfo{author}{Darmaki, A.A.}, \bibinfo{author}{Martino, L.},
+  \bibinfo{author}{Yeun, C.Y.}, \bibinfo{author}{Hammadi, Y.A.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Mikyas: Audit-First Evaluation of Large Language
+  Models for UAE Government Data Classification}}.
+\newblock \bibinfo{howpublished}{IEEE International Conference on Cyber
+  Humanities (IEEE-CH)}.
+\newblock \URLprefix \url{https://doi.org/10.1109/ieee-ch69852.2026.11780224},
+  \DOIprefix\doi{10.1109/ieee-ch69852.2026.11780224}.
+%Type = Misc
+\bibitem[{{Digital Dubai}(2019)}]{dubaiethics}
+\bibinfo{author}{{Digital Dubai}}, \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{{AI Principles and Ethics}}.
+\newblock \URLprefix
+  \url{https://www.digitaldubai.ae/initiatives/ai-principles-ethics}.
+  \bibinfo{note}{accessed 11 December 2026}.
+%Type = Misc
+\bibitem[{Dorobanu and Badea(2026)}]{incS099}
+\bibinfo{author}{Dorobanu, G.I.}, \bibinfo{author}{Badea, A.C.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{LLM-Based Geospatial Assistant for WebGIS Public
+  Service Applications}}.
+\newblock \bibinfo{howpublished}{AI}.
+\newblock \URLprefix \url{https://doi.org/10.3390/ai7020064},
+  \DOIprefix\doi{10.3390/ai7020064}.
+%Type = Misc
+\bibitem[{Duy et~al.(2026a)Duy, Ruangthamsing, Kamnuansilpa, Lowatcharin and
+  Setthasuravich}]{incS088}
+\bibinfo{author}{Duy, P.N.}, \bibinfo{author}{Ruangthamsing, C.},
+  \bibinfo{author}{Kamnuansilpa, P.}, \bibinfo{author}{Lowatcharin, G.},
+  \bibinfo{author}{Setthasuravich, P.}, \bibinfo{year}{2026}a.
+\newblock \bibinfo{title}{{Generative AI Adoption in Local Government: A
+  PLS-SEM and fsQCA Study of Vietnamese Civil Servants}}.
+\newblock \bibinfo{howpublished}{Administrative Sciences}.
+\newblock \URLprefix \url{https://doi.org/10.3390/admsci16080365},
+  \DOIprefix\doi{10.3390/admsci16080365}.
+%Type = Misc
+\bibitem[{Duy et~al.(2026b)Duy, Ruangthamsing, Kamnuansilpa, Lowatcharin and
+  Setthasuravich}]{incS091}
+\bibinfo{author}{Duy, P.N.}, \bibinfo{author}{Ruangthamsing, C.},
+  \bibinfo{author}{Kamnuansilpa, P.}, \bibinfo{author}{Lowatcharin, G.},
+  \bibinfo{author}{Setthasuravich, P.}, \bibinfo{year}{2026}b.
+\newblock \bibinfo{title}{{Generative AI in Developing Countries: Adoption
+  Dynamics in Vietnamese Local Government}}.
+\newblock \bibinfo{howpublished}{Informatics}.
+\newblock \URLprefix \url{https://doi.org/10.3390/informatics13020022},
+  \DOIprefix\doi{10.3390/informatics13020022}.
+%Type = Misc
+\bibitem[{Erokhin and Komendantova(2026)}]{incS085}
+\bibinfo{author}{Erokhin, D.}, \bibinfo{author}{Komendantova, N.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{From real time monitoring to ethical action:
+  Leveraging LLMs for crisis communication, Discourse, Analysis, and Governance
+  in the Public Sector}}.
+\newblock \bibinfo{howpublished}{IIASA PURE (International Institute of Applied
+  Systems Analysis)}.
+\newblock \URLprefix \url{https://openalex.org/W7225844694}.
+%Type = Misc
+\bibitem[{Erturk and Dissanayaka(2025)}]{incS039}
+\bibinfo{author}{Erturk, E.}, \bibinfo{author}{Dissanayaka, L.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Exploring the Operational Potential of Generative
+  Artificial Intelligence in Local Government Organizations}}.
+\newblock \bibinfo{howpublished}{Acadlore Transactions on AI and Machine
+  Learning}.
+\newblock \URLprefix \url{https://doi.org/10.56578/ataiml040403},
+  \DOIprefix\doi{10.56578/ataiml040403}.
+%Type = Misc
+\bibitem[{Fang and Xu(2023)}]{incS001}
+\bibinfo{author}{Fang, K.}, \bibinfo{author}{Xu, C.K.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{{Automating Government Response to Citizens
+  Questions: A Large Language Model-Based Question-Answering Guidance
+  Generation System}}.
+\newblock \bibinfo{howpublished}{International Conference on Digital Society
+  and Intelligent Systems (DSInS)}.
+\newblock \URLprefix \url{https://doi.org/10.1109/dsins60115.2023.10455136},
+  \DOIprefix\doi{10.1109/dsins60115.2023.10455136}.
+%Type = Misc
+\bibitem[{Febrian and Figueredo(2024)}]{incS012}
+\bibinfo{author}{Febrian, G.F.}, \bibinfo{author}{Figueredo, G.P.},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{KemenkeuGPT: Leveraging a Large Language Model on
+  Indonesia's Government Financial Data and Regulations to Enhance Decision
+  Making}}.
+\newblock \bibinfo{howpublished}{arXiv}.
+\newblock \URLprefix \url{https://doi.org/10.48550/arxiv.2407.21459},
+  \DOIprefix\doi{10.48550/arxiv.2407.21459}.
+%Type = Misc
+\bibitem[{Fitzpatrick et~al.(2025)Fitzpatrick, Kelly, Carey, Walsh and
+  Nugent}]{incS025}
+\bibinfo{author}{Fitzpatrick, T.}, \bibinfo{author}{Kelly, S.},
+  \bibinfo{author}{Carey, P.}, \bibinfo{author}{Walsh, D.},
+  \bibinfo{author}{Nugent, R.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Assessing Generative AI value in a public sector
+  context: evidence from a field experiment}}.
+\newblock \bibinfo{howpublished}{arXiv}.
+\newblock \URLprefix \url{https://doi.org/10.48550/arxiv.2502.09479},
+  \DOIprefix\doi{10.48550/arxiv.2502.09479}.
+%Type = Misc
+\bibitem[{Frieri and Orelli(2026)}]{incS095}
+\bibinfo{author}{Frieri, F.R.}, \bibinfo{author}{Orelli, R.L.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Governing generative AI in public administration:
+  Productivity, work redesign and reflective humanAI collaboration}}.
+\newblock \bibinfo{howpublished}{Public Money \& Management}.
+\newblock \URLprefix \url{https://doi.org/10.1080/09540962.2026.2703173},
+  \DOIprefix\doi{10.1080/09540962.2026.2703173}.
+%Type = Misc
+\bibitem[{Gao et~al.(2026)Gao, Matoshi, Rolshoven, Ellendorff, Jann, Schneider
+  and Stuermer}]{incS087}
+\bibinfo{author}{Gao, Y.}, \bibinfo{author}{Matoshi, V.},
+  \bibinfo{author}{Rolshoven, L.S.}, \bibinfo{author}{Ellendorff, T.},
+  \bibinfo{author}{Jann, J.A.}, \bibinfo{author}{Schneider, G.},
+  \bibinfo{author}{Stuermer, M.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Generating and Evaluating Sustainable Procurement
+  Criteria for the Swiss Public Sector using In-Context Prompting with Large
+  Language Models}}.
+\newblock \bibinfo{howpublished}{ACM Symposium on Document Engineering
+  (DocEng)}.
+\newblock \URLprefix \url{https://doi.org/10.1145/3820755.3821484},
+  \DOIprefix\doi{10.1145/3820755.3821484}.
+%Type = Misc
+\bibitem[{Ghasemizade(2026)}]{incS100}
+\bibinfo{author}{Ghasemizade, M.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{LLMs Take on Local Government Contracts}}.
+\newblock \bibinfo{howpublished}{ScholarWorks -A service of University of
+  Vermont Libraries (University of Vermont)}.
+\newblock \URLprefix \url{https://openalex.org/W7164257286}.
+%Type = Misc
+\bibitem[{Giraldi et~al.(2024)Giraldi, Rossi and Rudawska}]{incS007}
+\bibinfo{author}{Giraldi, L.}, \bibinfo{author}{Rossi, L.},
+  \bibinfo{author}{Rudawska, E.D.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{Evaluating public sector employee perceptions
+  towards artificial intelligence and generative artificial intelligence
+  integration}}.
+\newblock \bibinfo{howpublished}{Journal of Information Science}.
+\newblock \URLprefix \url{https://doi.org/10.1177/01655515241293775},
+  \DOIprefix\doi{10.1177/01655515241293775}.
+%Type = Misc
+\bibitem[{Goher(2024)}]{incS014}
+\bibinfo{author}{Goher, G.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{Navigating the integration of ChatGPT in UAEs
+  government sector: challenges and opportunities}}.
+\newblock \bibinfo{howpublished}{Digital Transformation and Society}.
+\newblock \URLprefix \url{https://doi.org/10.1108/dts-03-2024-0024},
+  \DOIprefix\doi{10.1108/dts-03-2024-0024}.
+%Type = Misc
+\bibitem[{Gong et~al.(2025)Gong, Bai, Gao, Luo and Ai}]{incS030}
+\bibinfo{author}{Gong, Q.}, \bibinfo{author}{Bai, Z.}, \bibinfo{author}{Gao,
+  X.}, \bibinfo{author}{Luo, D.}, \bibinfo{author}{Ai, S.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Collaborative Enhancement Method of Knowledge Graph
+  and Large Language Model for Dispatch of Government Citizen Hotline}}.
+\newblock \bibinfo{howpublished}{International Conference on Computer
+  Information Science and Artificial Intelligence (CISAI)}.
+\newblock \URLprefix \url{https://doi.org/10.1145/3773365.3773493},
+  \DOIprefix\doi{10.1145/3773365.3773493}.
+%Type = Misc
+\bibitem[{{Government of Dubai Protocol Department}(2024)}]{dubaicaio}
+\bibinfo{author}{{Government of Dubai Protocol Department}},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{Hamdan bin Mohammed appoints 22 Chief AI Officers
+  across government entities in Dubai}}.
+\newblock \bibinfo{howpublished}{News release, 9 June 2024}.
+\newblock \URLprefix
+  \url{https://www.protocol.dubai.ae/en/media-listing/news-events/hamdan-bin-mohammed-appoints-22-chief-ai-officers-across-government-entities-in-dubai/}.
+  \bibinfo{note}{accessed 11 December 2026}.
+%Type = Misc
+\bibitem[{Goyal(2025)}]{incS047}
+\bibinfo{author}{Goyal, S.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{LLM in Public Service Applications: CPGRAMS}}.
+\newblock \bibinfo{howpublished}{International Journal for Research in Applied
+  Science and Engineering Technology}.
+\newblock \URLprefix \url{https://doi.org/10.22214/ijraset.2025.70999},
+  \DOIprefix\doi{10.22214/ijraset.2025.70999}.
+%Type = Misc
+\bibitem[{Gupta et~al.(2025)Gupta, Pandey and Pal}]{incS026}
+\bibinfo{author}{Gupta, R.}, \bibinfo{author}{Pandey, G.},
+  \bibinfo{author}{Pal, S.K.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Automating Government Report Generation: A
+  Generative AI Approach for Efficient Data Extraction, Analysis, and
+  Visualization}}.
+\newblock \bibinfo{howpublished}{Digital Government Research and Practice}.
+\newblock \URLprefix \url{https://doi.org/10.1145/3691352},
+  \DOIprefix\doi{10.1145/3691352}.
+%Type = Misc
+\bibitem[{Han et~al.(2024)Han, Lu, Xu, You and Wu}]{incS011}
+\bibinfo{author}{Han, J.}, \bibinfo{author}{Lu, J.}, \bibinfo{author}{Xu, Y.},
+  \bibinfo{author}{You, J.}, \bibinfo{author}{Wu, B.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{Intelligent Practices of Large Language Models in
+  Digital Government Services}}.
+\newblock \bibinfo{howpublished}{IEEE Access}.
+\newblock \URLprefix \url{https://doi.org/10.1109/access.2024.3349969},
+  \DOIprefix\doi{10.1109/access.2024.3349969}.
+%Type = Misc
+\bibitem[{{Hasegawa Masaki}(2025)}]{incS048}
+\bibinfo{author}{{Hasegawa Masaki}}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{LLM-Assisted Detecting and Redacting Confidential
+  Information for Government Information Disclosure}}.
+\newblock \bibinfo{howpublished}{VTechWorks (Virginia Tech)}.
+\newblock \URLprefix \url{https://openalex.org/W7111828154}.
+%Type = Misc
+\bibitem[{Hatam et~al.(2026)Hatam, Alamsyah and Irawan}]{incS094}
+\bibinfo{author}{Hatam, M.N.}, \bibinfo{author}{Alamsyah, A.},
+  \bibinfo{author}{Irawan, H.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Governance-by-Design: Synergizing Generative AI and
+  Blockchain for Scalable and Trustworthy Public Service Delivery}}.
+\newblock \bibinfo{howpublished}{International Conference on Enterprise and
+  Industrial System (ICOEINS)}.
+\newblock \URLprefix \url{https://doi.org/10.1109/icoeins69996.2026.11605525},
+  \DOIprefix\doi{10.1109/icoeins69996.2026.11605525}.
+%Type = Misc
+\bibitem[{Heng et~al.(2026)Heng, Holvoet and Lindsey}]{incS120}
+\bibinfo{author}{Heng, G.}, \bibinfo{author}{Holvoet, K.G.},
+  \bibinfo{author}{Lindsey, N.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Scaling Access to California Electronic Government
+  Publications: Exploring a Hybrid Workflow for Harvesting, Selection, and
+  LLM-Assisted Cataloging}}.
+\newblock \bibinfo{howpublished}{Cataloging \& Classification Quarterly}.
+\newblock \URLprefix \url{https://doi.org/10.1080/01639374.2026.2769269},
+  \DOIprefix\doi{10.1080/01639374.2026.2769269}.
+%Type = Article
+\bibitem[{Hong et~al.(2018)Hong, F{\`a}bregues, Bartlett, Boardman, Cargo,
+  Dagenais et~al.}]{hong2018mmat}
+\bibinfo{author}{Hong, Q.N.}, \bibinfo{author}{F{\`a}bregues, S.},
+  \bibinfo{author}{Bartlett, G.}, \bibinfo{author}{Boardman, F.},
+  \bibinfo{author}{Cargo, M.}, \bibinfo{author}{Dagenais, P.}, et~al.,
+  \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{The mixed methods appraisal tool ({MMAT}) version
+  2018 for information professionals and researchers}.
+\newblock \bibinfo{journal}{Education for Information} \bibinfo{volume}{34},
+  \bibinfo{pages}{285--291}.
+\newblock \DOIprefix\doi{10.3233/EFI-180221}.
+%Type = Misc
+\bibitem[{Huang et~al.(2025)Huang, Huang and Hwang}]{incS044}
+\bibinfo{author}{Huang, Y.S.}, \bibinfo{author}{Huang, C.H.},
+  \bibinfo{author}{Hwang, B.L.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Generative AI in Government Policy Support: A Case
+  Study of Taiwan STPI}}.
+\newblock \bibinfo{howpublished}{IT Professional}.
+\newblock \URLprefix \url{https://doi.org/10.1109/mitp.2025.3566740},
+  \DOIprefix\doi{10.1109/mitp.2025.3566740}.
+%Type = Misc
+\bibitem[{Jain et~al.(2026)Jain, Jaiswal and Rathore}]{incS074}
+\bibinfo{author}{Jain, A.S.}, \bibinfo{author}{Jaiswal, M.P.},
+  \bibinfo{author}{Rathore, B.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Bridging the digital divide: how generative
+  AI-powered digital platforms enhance e-government service delivery}}.
+\newblock \bibinfo{howpublished}{Science and Public Policy}.
+\newblock \URLprefix \url{https://doi.org/10.1093/scipol/scaf097},
+  \DOIprefix\doi{10.1093/scipol/scaf097}.
+%Type = Misc
+\bibitem[{Johanovský and Vrabcová(2026)}]{incS121}
+\bibinfo{author}{Johanovský, L.}, \bibinfo{author}{Vrabcová, P.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Sentiment Analysis of Government Mobile App Reviews:
+  Validating Zero-Shot Classification with a Large Language Model}}.
+\newblock \bibinfo{howpublished}{Research Square}.
+\newblock \URLprefix \url{https://doi.org/10.21203/rs.3.rs-11156504/v1},
+  \DOIprefix\doi{10.21203/rs.3.rs-11156504/v1}.
+%Type = Misc
+\bibitem[{Jonathan(2026)}]{incS066}
+\bibinfo{author}{Jonathan, G.M.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Algorithmic Authority in Practice: Generative AI,
+  Decision-Making, and Accountability in Public Administration}}.
+\newblock \bibinfo{howpublished}{Digital Government Research and Practice}.
+\newblock \URLprefix \url{https://doi.org/10.1145/3859490},
+  \DOIprefix\doi{10.1145/3859490}.
+%Type = Misc
+\bibitem[{Kano(2025)}]{incS035}
+\bibinfo{author}{Kano, E.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Enhancing Storyboard Production with Generative AI:
+  A Case Study on Public Sector Digital Transformation}}.
+\newblock \bibinfo{howpublished}{International Association of Societies of
+  Design Research Congress (IASDR)}.
+\newblock \URLprefix \url{https://doi.org/10.21606/iasdr.2025.1189},
+  \DOIprefix\doi{10.21606/iasdr.2025.1189}.
+%Type = Misc
+\bibitem[{Kano and Tsuda(2025)}]{incS051}
+\bibinfo{author}{Kano, E.}, \bibinfo{author}{Tsuda, K.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Local Government Officials Interest in Generative AI
+  and Its Influence on Broader Engagement with Digital Technologies}}.
+\newblock \bibinfo{howpublished}{Procedia Computer Science}.
+\newblock \URLprefix \url{https://doi.org/10.1016/j.procs.2025.09.354},
+  \DOIprefix\doi{10.1016/j.procs.2025.09.354}.
+%Type = Misc
+\bibitem[{Kaur et~al.(2025)Kaur, Liu and Sim}]{incS062}
+\bibinfo{author}{Kaur, R.}, \bibinfo{author}{Liu, J.}, \bibinfo{author}{Sim,
+  C.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Validating Large Language Models (LLMs) for Economic
+  and Inflation Forecasting in Aotearoa New Zealands Public Sector}}.
+\newblock \bibinfo{howpublished}{AIoT Global Summit}.
+\newblock \URLprefix \url{https://doi.org/10.34074/proc.250117},
+  \DOIprefix\doi{10.34074/proc.250117}.
+%Type = Misc
+\bibitem[{Kim(2025)}]{incS061}
+\bibinfo{author}{Kim, E.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Study on Application Cases of Generative AI PoC in
+  Public Sector}}.
+\newblock \bibinfo{howpublished}{Journal of the Korea Society of Computer and
+  Information}.
+\newblock \URLprefix \url{https://doi.org/10.9708/jksci.2025.30.03.009},
+  \DOIprefix\doi{10.9708/jksci.2025.30.03.009}.
+%Type = Misc
+\bibitem[{Kleiman and Barbosa(2025)}]{incS052}
+\bibinfo{author}{Kleiman, F.}, \bibinfo{author}{Barbosa, M.M.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Management and Performance Program Chatbot: A Use
+  Case of Large Language Model in the Federal Public Sector in Brazil}}.
+\newblock \bibinfo{howpublished}{Digital Government Research and Practice}.
+\newblock \URLprefix \url{https://doi.org/10.1145/3700141},
+  \DOIprefix\doi{10.1145/3700141}.
+%Type = Misc
+\bibitem[{Kone et~al.(2024)Kone, Leonteva, Diallo, Haouba and COLLET}]{incS003}
+\bibinfo{author}{Kone, L.A.}, \bibinfo{author}{Leonteva, A.O.},
+  \bibinfo{author}{Diallo, M.T.}, \bibinfo{author}{Haouba, A.},
+  \bibinfo{author}{COLLET, P.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{AI Ethical Framework: A Government-Centric Tool
+  Using Generative AI}}.
+\newblock \bibinfo{howpublished}{International Journal of Advanced Computer
+  Science and Applications}.
+\newblock \URLprefix \url{https://doi.org/10.14569/ijacsa.2024.0151108},
+  \DOIprefix\doi{10.14569/ijacsa.2024.0151108}.
+%Type = Misc
+\bibitem[{Kozachek and Srivastava(2026)}]{incS116}
+\bibinfo{author}{Kozachek, D.}, \bibinfo{author}{Srivastava, K.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Read and Ignore: What Self-Directed LLM Agents Do in
+  Public Service Scenarios}}.
+\newblock \bibinfo{howpublished}{arXiv}.
+\newblock \URLprefix \url{https://doi.org/10.48550/arxiv.2611.15460},
+  \DOIprefix\doi{10.48550/arxiv.2611.15460}.
+%Type = Misc
+\bibitem[{Lamchek and Trieu(2026)}]{incS119}
+\bibinfo{author}{Lamchek, J.S.}, \bibinfo{author}{Trieu, V.H.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Risk Regulation of Generative Artificial
+  Intelligence in the Australian Government: the Case of Microsoft Copilot}}.
+\newblock \bibinfo{howpublished}{Technology and Regulation}.
+\newblock \URLprefix \url{https://doi.org/10.71265/esg7cf11},
+  \DOIprefix\doi{10.71265/esg7cf11}.
+%Type = Misc
+\bibitem[{Lee et~al.(2024)Lee, Shankararaman and Ouh}]{incS006}
+\bibinfo{author}{Lee, A.H.S.}, \bibinfo{author}{Shankararaman, V.R.},
+  \bibinfo{author}{Ouh, E.L.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{Enhancing Government Service Delivery: A Case Study
+  of ACQAR Implementation and Lessons Learned from ChatGPT Integration in a
+  Singapore Government Agency}}.
+\newblock \bibinfo{howpublished}{Annual International Conference on Digital
+  Government Research}.
+\newblock \URLprefix \url{https://doi.org/10.1145/3657054.3657130},
+  \DOIprefix\doi{10.1145/3657054.3657130}.
+%Type = Misc
+\bibitem[{Lee et~al.(2025)Lee, Kim and Whang}]{incS060}
+\bibinfo{author}{Lee, K.}, \bibinfo{author}{Kim, H.}, \bibinfo{author}{Whang,
+  J.J.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{SAIF: A Comprehensive Framework for Evaluating the
+  Risks of Generative AI in the Public Sector}}.
+\newblock \bibinfo{howpublished}{arXiv}.
+\newblock \URLprefix \url{https://doi.org/10.48550/arxiv.2501.08814},
+  \DOIprefix\doi{10.48550/arxiv.2501.08814}.
+%Type = Misc
+\bibitem[{Lee(2024)}]{incS009}
+\bibinfo{author}{Lee, L.J.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{Importance-satisfaction analysis of AI technology in
+  public administration: Focusing on the utilization of ChatGPT}}.
+\newblock \bibinfo{howpublished}{Journal of the Korea Academia-Industrial
+  cooperation Society}.
+\newblock \URLprefix \url{https://doi.org/10.5762/kais.2024.25.11.913},
+  \DOIprefix\doi{10.5762/kais.2024.25.11.913}.
+%Type = Misc
+\bibitem[{Lewis et~al.(2020)Lewis, Perez, Piktus, Petroni, Karpukhin, Goyal
+  et~al.}]{lewis2020rag}
+\bibinfo{author}{Lewis, P.}, \bibinfo{author}{Perez, E.},
+  \bibinfo{author}{Piktus, A.}, \bibinfo{author}{Petroni, F.},
+  \bibinfo{author}{Karpukhin, V.}, \bibinfo{author}{Goyal, N.}, et~al.,
+  \bibinfo{year}{2020}.
+\newblock \bibinfo{title}{Retrieval-augmented generation for
+  knowledge-intensive {NLP} tasks}.
+\newblock \bibinfo{howpublished}{arXiv:2005.11401}.
+\newblock \URLprefix \url{https://arxiv.org/abs/2005.11401}.
+%Type = Misc
+\bibitem[{Lindner et~al.(2026)Lindner, Brennecke, Ludwig, Hrach, Roemer, Burow
+  and Ludwig}]{incS102}
+\bibinfo{author}{Lindner, M.L.}, \bibinfo{author}{Brennecke, R.},
+  \bibinfo{author}{Ludwig, S.}, \bibinfo{author}{Hrach, C.},
+  \bibinfo{author}{Roemer, I.}, \bibinfo{author}{Burow, S.},
+  \bibinfo{author}{Ludwig, A.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Leveraging Large Language Models for Automated BPMN
+  2.0 Process Modelling in Public Administration}}.
+\newblock \bibinfo{howpublished}{Procedia Computer Science}.
+\newblock \URLprefix \url{https://doi.org/10.1016/j.procs.2026.09.274},
+  \DOIprefix\doi{10.1016/j.procs.2026.09.274}.
+%Type = Misc
+\bibitem[{Liu et~al.(2025)Liu, Geng and Hart}]{incS036}
+\bibinfo{author}{Liu, S.}, \bibinfo{author}{Geng, M.}, \bibinfo{author}{Hart,
+  R.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Exploring Generative AI Techniques in Government: A
+  Case Study}}.
+\newblock \bibinfo{howpublished}{arXiv}.
+\newblock \URLprefix \url{2504.10497v2}.
+%Type = Misc
+\bibitem[{Liu et~al.(2026)Liu, Chu, Guo and Cui}]{incS096}
+\bibinfo{author}{Liu, T.}, \bibinfo{author}{Chu, Z.}, \bibinfo{author}{Guo,
+  Y.}, \bibinfo{author}{Cui, W.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{How Do Government Chatbots With and Without Deployed
+  Generative AI Influence Institutionalized Political Participation Willingness
+  of Chinese Citizens?}}
+\newblock \bibinfo{howpublished}{International Journal of Technology and Human
+  Interaction}.
+\newblock \URLprefix \url{https://doi.org/10.4018/ijthi.410253},
+  \DOIprefix\doi{10.4018/ijthi.410253}.
+%Type = Misc
+\bibitem[{Lovari and Rosa(2025)}]{incS037}
+\bibinfo{author}{Lovari, A.}, \bibinfo{author}{Rosa, F.D.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Exploring the Challenges of Generative AI on Public
+  Sector Communication in Europe}}.
+\newblock \bibinfo{howpublished}{Media and Communication}.
+\newblock \URLprefix \url{https://doi.org/10.17645/mac.9644},
+  \DOIprefix\doi{10.17645/mac.9644}.
+%Type = Misc
+\bibitem[{Lu et~al.(2026)Lu, Zhou and Hong}]{incS126}
+\bibinfo{author}{Lu, S.H.}, \bibinfo{author}{Zhou, Y.}, \bibinfo{author}{Hong,
+  T.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{The Triple identity of generative AI in public
+  governance: dilemmas and adaptive solutions}}.
+\newblock \bibinfo{howpublished}{Humanities and Social Sciences
+  Communications}.
+\newblock \URLprefix \url{https://doi.org/10.1057/s41599-026-09400-4},
+  \DOIprefix\doi{10.1057/s41599-026-09400-4}.
+%Type = Misc
+\bibitem[{Lubis and Sabila(2025)}]{incS054}
+\bibinfo{author}{Lubis, M.D.S.}, \bibinfo{author}{Sabila, P.C.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Optimizing Natural Language Processing Using ChatGPT
+  for Automated Question and Answer Systems in Public Services}}.
+\newblock \bibinfo{howpublished}{International Journal of Information System
+  and Innovative Technology}.
+\newblock \URLprefix \url{https://doi.org/10.63322/y3d3yr10},
+  \DOIprefix\doi{10.63322/y3d3yr10}.
+%Type = Misc
+\bibitem[{Luca et~al.(2024)Luca, Marco, Hupont, Eimear and Sven}]{incS017}
+\bibinfo{author}{Luca, T.}, \bibinfo{author}{Marco, C.},
+  \bibinfo{author}{Hupont, I.}, \bibinfo{author}{Eimear, F.},
+  \bibinfo{author}{Sven, S.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{The potential of generative AI for the public
+  sector: current use, key questions and policy considerations}}.
+\newblock \bibinfo{howpublished}{RePEc: Research Papers in Economics}.
+\newblock \URLprefix \url{https://openalex.org/W7112879981}.
+%Type = Misc
+\bibitem[{Majumder et~al.(2025)Majumder, Li, Ouyang, Rodolfa, Eneva, Nyarko and
+  Ho}]{incS053}
+\bibinfo{author}{Majumder, S.}, \bibinfo{author}{Li, Z.},
+  \bibinfo{author}{Ouyang, D.}, \bibinfo{author}{Rodolfa, K.T.},
+  \bibinfo{author}{Eneva, E.}, \bibinfo{author}{Nyarko, J.},
+  \bibinfo{author}{Ho, D.E.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Not Your Typical Government Tipline: LLM-Assisted
+  Routing of Environmental Protection Agency Citizen Tips}}.
+\newblock \bibinfo{howpublished}{Conference on Empirical Methods in Natural
+  Language Processing (EMNLP)}.
+\newblock \URLprefix \url{https://doi.org/10.18653/v1/2025.emnlp-main.1788},
+  \DOIprefix\doi{10.18653/v1/2025.emnlp-main.1788}.
+%Type = Misc
+\bibitem[{Marcacini et~al.(2025)Marcacini, Valverde-Rebaza, Turine, dos Santos,
+  Levcovitz and Rezende}]{incS049}
+\bibinfo{author}{Marcacini, R.M.}, \bibinfo{author}{Valverde-Rebaza, J.},
+  \bibinfo{author}{Turine, M.A.S.}, \bibinfo{author}{dos Santos, B.N.},
+  \bibinfo{author}{Levcovitz, S.}, \bibinfo{author}{Rezende, S.O.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{LLM4Gov: A Privacy-Preserving Approach to
+  Teacher-Student Fine-Tuning of Distilled LLMs for the Public Sector}}.
+\newblock \bibinfo{howpublished}{Anais do Latin American Symposium on Digital
+  Government (LASDiGov)}.
+\newblock \URLprefix \url{https://doi.org/10.5753/lasdigov.2025.9471},
+  \DOIprefix\doi{10.5753/lasdigov.2025.9471}.
+%Type = Misc
+\bibitem[{Marques et~al.(2026)Marques, Oliveira, Luna, Sousa, de~Macêdo and
+  Andrade}]{incS128}
+\bibinfo{author}{Marques, A.B.}, \bibinfo{author}{Oliveira, R.},
+  \bibinfo{author}{Luna, R.N.G.}, \bibinfo{author}{Sousa, A.},
+  \bibinfo{author}{de~Macêdo, J.A.F.}, \bibinfo{author}{Andrade, R.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Using ChatGPT to Support Accessibility Requirements
+  Specification: Experience from a Public Sector Platform}}.
+\newblock \bibinfo{howpublished}{Workshop em Engenharia de Requisitos (WER)}.
+\newblock \URLprefix \url{https://doi.org/10.29327/1884517.29-29},
+  \DOIprefix\doi{10.29327/1884517.29-29}.
+%Type = Misc
+\bibitem[{Mastrogiovanni et~al.(2025)Mastrogiovanni, Gaara and Zhao}]{incS055}
+\bibinfo{author}{Mastrogiovanni, S.}, \bibinfo{author}{Gaara, L.L.},
+  \bibinfo{author}{Zhao, Z.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Participatory Artificial Intelligence Design in
+  Smart Cities: LLM-Driven Public Sector in China and the U.S.}}
+\newblock \bibinfo{howpublished}{International Conference on Industrial
+  Engineering and Operations Management (IEOM)}.
+\newblock \URLprefix \url{https://doi.org/10.46254/na10.20250379},
+  \DOIprefix\doi{10.46254/na10.20250379}.
+%Type = Misc
+\bibitem[{de~Melo Cezar~Alves et~al.(2025)de~Melo Cezar~Alves, Silva, Santos,
+  Valença and dos Santos~Brito}]{incS042}
+\bibinfo{author}{de~Melo Cezar~Alves, K.}, \bibinfo{author}{Silva, M.},
+  \bibinfo{author}{Santos, E.}, \bibinfo{author}{Valença, G.},
+  \bibinfo{author}{dos Santos~Brito, K.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Generative AI approach for creating and validating
+  simplified versions of government documents}}.
+\newblock \bibinfo{howpublished}{Annual International Conference on Digital
+  Government Research}.
+\newblock \URLprefix \url{https://doi.org/10.59490/dgo.2025.968},
+  \DOIprefix\doi{10.59490/dgo.2025.968}.
+%Type = Misc
+\bibitem[{Mikalef et~al.(2026)Mikalef, Medaglia, Tangi and Paula}]{incS123}
+\bibinfo{author}{Mikalef, P.}, \bibinfo{author}{Medaglia, R.},
+  \bibinfo{author}{Tangi, L.}, \bibinfo{author}{Paula, R.M.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{The Adoption of Generative AI in EU Public
+  Administrations:Exploring Individual Behaviours and Organisational
+  Approaches}}.
+\newblock \bibinfo{howpublished}{Indexed record}.
+\newblock \URLprefix \url{https://doi.org/10.2760/6526635},
+  \DOIprefix\doi{10.2760/6526635}.
+%Type = Misc
+\bibitem[{Montero et~al.(2026)Montero, Machado, Girardi, Silva, Both,
+  de~Almeida, Maran and Machado}]{incS127}
+\bibinfo{author}{Montero, P.}, \bibinfo{author}{Machado, F.},
+  \bibinfo{author}{Girardi, F.}, \bibinfo{author}{Silva, G.},
+  \bibinfo{author}{Both, T.}, \bibinfo{author}{de~Almeida, G.L.},
+  \bibinfo{author}{Maran, V.}, \bibinfo{author}{Machado, A.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Towards Reliable AI in Public Administration: An
+  Analysis of LLM-Generated Legal Opinions}}.
+\newblock \bibinfo{howpublished}{International Conference on Enterprise
+  Information Systems}.
+\newblock \URLprefix \url{https://doi.org/10.5220/0014691300004018},
+  \DOIprefix\doi{10.5220/0014691300004018}.
+%Type = Misc
+\bibitem[{Moon et~al.(2026)Moon, Tamura, Zhai, Habib, Shirazi, Kassam, Saxena
+  and Guha}]{incS125}
+\bibinfo{author}{Moon, E.S.Y.}, \bibinfo{author}{Tamura, M.},
+  \bibinfo{author}{Zhai, A.}, \bibinfo{author}{Habib, N.},
+  \bibinfo{author}{Shirazi, B.}, \bibinfo{author}{Kassam, A.},
+  \bibinfo{author}{Saxena, D.}, \bibinfo{author}{Guha, S.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{The Promises and Perils of using LLMs for Effective
+  Public Services}}.
+\newblock \bibinfo{howpublished}{CHI Conference on Human Factors in Computing
+  Systems}.
+\newblock \URLprefix \url{https://doi.org/10.1145/3772318.3790297},
+  \DOIprefix\doi{10.1145/3772318.3790297}.
+%Type = Misc
+\bibitem[{Musumeci et~al.(2024)Musumeci, Brienza, Suriani, Nardi and
+  Bloisi}]{incS013}
+\bibinfo{author}{Musumeci, E.}, \bibinfo{author}{Brienza, M.},
+  \bibinfo{author}{Suriani, V.}, \bibinfo{author}{Nardi, D.},
+  \bibinfo{author}{Bloisi, D.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{LLM Based Multi-Agent Generation of Semi-structured
+  Documents from Semantic Templates in the Public Administration Domain}}.
+\newblock \bibinfo{howpublished}{Interacción}.
+\newblock \URLprefix \url{https://doi.org/10.48550/arxiv.2402.14871},
+  \DOIprefix\doi{10.48550/arxiv.2402.14871}.
+%Type = Misc
+\bibitem[{N(2026)}]{incS097}
+\bibinfo{author}{N, T.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{IMPLEMENTING GENERATIVE AI UNDER REGULATORY
+  CONSTRAINTS: TENSIONS AND ADAPTATIONS IN PUBLIC SECTOR ORGANIZATIONS}}.
+\newblock \bibinfo{howpublished}{International Journal of Engineering Applied
+  Sciences and Technology}.
+\newblock \URLprefix \url{https://doi.org/10.33564/ijeast.2026.v11i05.005},
+  \DOIprefix\doi{10.33564/ijeast.2026.v11i05.005}.
+%Type = Misc
+\bibitem[{Noh and Choi(2026)}]{incS077}
+\bibinfo{author}{Noh, H.}, \bibinfo{author}{Choi, Y.C.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Design and Formative Evaluation of a Generative AI
+  Copilot for SDG Relevance Analysis in Local Government Cultural Projects}}.
+\newblock \bibinfo{howpublished}{Korean Comparative Government Review}.
+\newblock \URLprefix \url{https://doi.org/10.18397/kcgr.2026.30.3.181},
+  \DOIprefix\doi{10.18397/kcgr.2026.30.3.181}.
+%Type = Misc
+\bibitem[{Noonpakdee(2024)}]{incS019}
+\bibinfo{author}{Noonpakdee, W.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{User Adoption of Generative AI for Government
+  Information Services in Thailand}}.
+\newblock \bibinfo{howpublished}{Rajapark Journal}.
+\newblock \URLprefix \url{https://openalex.org/W7215595545}.
+%Type = Misc
+\bibitem[{Nur and Oktavia(2026)}]{incS068}
+\bibinfo{author}{Nur, M.}, \bibinfo{author}{Oktavia, T.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Analysis of Generative AI Chatbot in Improving
+  Public Services: A Case Study on Program Indonesia Pintar (PIP) for Primary
+  and Secondary Education}}.
+\newblock \bibinfo{howpublished}{Attractive Innovative Education Journal}.
+\newblock \URLprefix \url{https://openalex.org/W7216018065}.
+%Type = Misc
+\bibitem[{Nuviadenu et~al.(2026)Nuviadenu, Masombuka, Mnkandla and
+  Sibiya}]{incS112}
+\bibinfo{author}{Nuviadenu, J.}, \bibinfo{author}{Masombuka, T.},
+  \bibinfo{author}{Mnkandla, E.}, \bibinfo{author}{Sibiya, M.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Overcoming the data desert: generative AI techniques
+  for synthesising anonymised deployment logs in regulated public sectors}}.
+\newblock \bibinfo{howpublished}{Scientific Reports}.
+\newblock \URLprefix \url{https://doi.org/10.1038/s41598-026-63574-0},
+  \DOIprefix\doi{10.1038/s41598-026-63574-0}.
+%Type = Misc
+\bibitem[{Nzobonimpa et~al.(2026)Nzobonimpa, Savard and Lawarée}]{incS092}
+\bibinfo{author}{Nzobonimpa, S.}, \bibinfo{author}{Savard, J.},
+  \bibinfo{author}{Lawarée, J.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Generative AI in public administration: evaluating a
+  fine-tuned large language model for policy briefing notes}}.
+\newblock \bibinfo{howpublished}{Science and Public Policy}.
+\newblock \URLprefix \url{https://doi.org/10.1093/scipol/scag026},
+  \DOIprefix\doi{10.1093/scipol/scag026}.
+%Type = Misc
+\bibitem[{OECD(2026)}]{incS090}
+\bibinfo{author}{OECD}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Generative AI experimentation in government:
+  Learning from emerging guidelines}}.
+\newblock \bibinfo{howpublished}{OECD working papers on public governance}.
+\newblock \URLprefix \url{https://doi.org/10.1787/42815683-en},
+  \DOIprefix\doi{10.1787/42815683-en}.
+%Type = Misc
+\bibitem[{P et~al.(2024)P, K, A and S}]{incS015}
+\bibinfo{author}{P, K.}, \bibinfo{author}{K, R.}, \bibinfo{author}{A, S.},
+  \bibinfo{author}{S, S.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{TNGov-GPT: Pioneering Conversational AI Chat through
+  Tamil Nadu Government Insights and Transformer Innovations}}.
+\newblock \bibinfo{howpublished}{International Conference on Advanced Infocomm
+  Technology}.
+\newblock \URLprefix \url{https://doi.org/10.1109/icait61638.2024.10690724},
+  \DOIprefix\doi{10.1109/icait61638.2024.10690724}.
+%Type = Article
+\bibitem[{Page et~al.(2021)Page, McKenzie, Bossuyt, Boutron, Hoffmann, Mulrow
+  et~al.}]{page2021prisma}
+\bibinfo{author}{Page, M.J.}, \bibinfo{author}{McKenzie, J.E.},
+  \bibinfo{author}{Bossuyt, P.M.}, \bibinfo{author}{Boutron, I.},
+  \bibinfo{author}{Hoffmann, T.C.}, \bibinfo{author}{Mulrow, C.D.}, et~al.,
+  \bibinfo{year}{2021}.
+\newblock \bibinfo{title}{The {PRISMA} 2020 statement: an updated guideline for
+  reporting systematic reviews}.
+\newblock \bibinfo{journal}{BMJ} \bibinfo{volume}{372}, \bibinfo{pages}{n71}.
+\newblock \DOIprefix\doi{10.1136/bmj.n71}.
+%Type = Misc
+\bibitem[{Pandey(2024)}]{incS018}
+\bibinfo{author}{Pandey, J.K.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{Unlocking the power and future potential of
+  generative AI in government transformation}}.
+\newblock \bibinfo{howpublished}{Transforming Government People Process and
+  Policy}.
+\newblock \URLprefix \url{https://doi.org/10.1108/tg-01-2024-0006},
+  \DOIprefix\doi{10.1108/tg-01-2024-0006}.
+%Type = Misc
+\bibitem[{Papageorgiou et~al.(2024)Papageorgiou, Sarlis, Maragoudakis and
+  Tjortjis}]{incS005}
+\bibinfo{author}{Papageorgiou, G.}, \bibinfo{author}{Sarlis, V.},
+  \bibinfo{author}{Maragoudakis, M.}, \bibinfo{author}{Tjortjis, C.},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{Enhancing E-Government Services through
+  State-of-the-Art, Modular, and Reproducible Architecture over Large Language
+  Models}}.
+\newblock \bibinfo{howpublished}{Applied Sciences}.
+\newblock \URLprefix \url{https://doi.org/10.3390/app14188259},
+  \DOIprefix\doi{10.3390/app14188259}.
+%Type = Misc
+\bibitem[{Patle et~al.(2026)Patle, Ajalkar, Jadhav, Undalkar and
+  Tamboli}]{incS093}
+\bibinfo{author}{Patle, A.}, \bibinfo{author}{Ajalkar, D.A.},
+  \bibinfo{author}{Jadhav, S.}, \bibinfo{author}{Undalkar, S.},
+  \bibinfo{author}{Tamboli, T.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{GovGuideBot: LLM for Government Document
+  Assistance}}.
+\newblock \bibinfo{howpublished}{Advances in intelligent systems
+  research/Advances in Intelligent Systems Research}.
+\newblock \URLprefix \url{https://doi.org/10.2991/978-94-6239-678-4_38},
+  \DOIprefix\doi{10.2991/978-94-6239-678-4\_38}.
+%Type = Misc
+\bibitem[{Paudel et~al.(2026)Paudel, Timilsina, Ayer, Subedi, Gaire, Lamichhane
+  and Pokhrel}]{incS069}
+\bibinfo{author}{Paudel, A.}, \bibinfo{author}{Timilsina, B.},
+  \bibinfo{author}{Ayer, T.S.}, \bibinfo{author}{Subedi, Y.P.},
+  \bibinfo{author}{Gaire, S.}, \bibinfo{author}{Lamichhane, N.},
+  \bibinfo{author}{Pokhrel, S.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Analyzing Conversational LLMs for Nepali Municipal
+  Services: A Comparative Study of Retrieval-Augmented and Fine-Tuned
+  Approaches}}.
+\newblock \bibinfo{howpublished}{2026 International Conference on ICT and
+  Photonics (ICTP)}.
+\newblock \URLprefix \url{https://doi.org/10.1109/ictp67998.2026.11485191},
+  \DOIprefix\doi{10.1109/ictp67998.2026.11485191}.
+%Type = Misc
+\bibitem[{Phonsupharak and Panthong(2026)}]{incS072}
+\bibinfo{author}{Phonsupharak, A.}, \bibinfo{author}{Panthong, R.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Automated government document analysis and
+  classification using robotic process automation-ChatGPT model}}.
+\newblock \bibinfo{howpublished}{IAES International Journal of Artificial
+  Intelligence}.
+\newblock \URLprefix \url{https://doi.org/10.11591/ijai.v15.i5.pp4862-4877},
+  \DOIprefix\doi{10.11591/ijai.v15.i5.pp4862-4877}.
+%Type = Misc
+\bibitem[{Pulkkinen et~al.(2026)Pulkkinen, Rantamäki and Laukka}]{incS131}
+\bibinfo{author}{Pulkkinen, J.}, \bibinfo{author}{Rantamäki, A.},
+  \bibinfo{author}{Laukka, E.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Why generative AI adoption stalls across public
+  service domains: an AMO comparison of Finnish wellbeing and municipal
+  technical services}}.
+\newblock \bibinfo{howpublished}{Transforming Government People Process and
+  Policy}.
+\newblock \URLprefix \url{https://doi.org/10.1108/tg-05-2026-0261},
+  \DOIprefix\doi{10.1108/tg-05-2026-0261}.
+%Type = Misc
+\bibitem[{Qureshi(2026)}]{bgSaudiITSM}
+\bibinfo{author}{Qureshi, M.H.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{GENERATIVE AI-ENHANCED IT SERVICE MANAGEMENT FOR
+  CLOUD OPERATIONS IN SAUDI GOVERNMENT ORGANIZATIONS}}.
+\newblock \bibinfo{howpublished}{Global journal of research in science and
+  technology}.
+\newblock \URLprefix \url{https://doi.org/10.58175/gjrst.2026.4.3.0087},
+  \DOIprefix\doi{10.58175/gjrst.2026.4.3.0087}.
+%Type = Misc
+\bibitem[{Rachakum et~al.(2026)Rachakum, Boonrod, orn Vongtavee, Luaphol,
+  Tummawat, Rachatawetchakul and Promboonruang}]{incS075}
+\bibinfo{author}{Rachakum, Y.}, \bibinfo{author}{Boonrod, T.},
+  \bibinfo{author}{orn Vongtavee, S.}, \bibinfo{author}{Luaphol, B.},
+  \bibinfo{author}{Tummawat, M.}, \bibinfo{author}{Rachatawetchakul, K.},
+  \bibinfo{author}{Promboonruang, S.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Comparison of LLMs for AI Chatbots in Local
+  Government Public Services}}.
+\newblock \bibinfo{howpublished}{Journal of Applied Informatics and
+  Technology}.
+\newblock \URLprefix \url{https://openalex.org/W7218273473}.
+%Type = Misc
+\bibitem[{Rahman et~al.(2026)Rahman, Connor, Dickinson, Henne and
+  McDermott}]{incS110}
+\bibinfo{author}{Rahman, S.}, \bibinfo{author}{Connor, J.},
+  \bibinfo{author}{Dickinson, H.}, \bibinfo{author}{Henne, K.},
+  \bibinfo{author}{McDermott, V.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Navigating complexity: A relational perspective on
+  generative AI adoption in government}}.
+\newblock \bibinfo{howpublished}{Australian Journal of Public Administration}.
+\newblock \URLprefix \url{https://doi.org/10.1111/1467-8500.70044},
+  \DOIprefix\doi{10.1111/1467-8500.70044}.
+%Type = Misc
+\bibitem[{RAMLI(2025)}]{incS034}
+\bibinfo{author}{RAMLI, M.S.B.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{ENHANCING JOB ROTATION ONBOARDING IN THE MALAYSIAN
+  PUBLIC SECTOR: A NotebookLM Large Language Model Case Study}}.
+\newblock \bibinfo{howpublished}{Indexed record}.
+\newblock \URLprefix \url{https://doi.org/10.33774/coe-2025-pnstv},
+  \DOIprefix\doi{10.33774/coe-2025-pnstv}.
+%Type = Misc
+\bibitem[{Ramos et~al.(2025)Ramos, Brom, Souza, Weigang, Oliveira, dos Reis,
+  Salm, Freitas et~al.}]{incS031}
+\bibinfo{author}{Ramos, R.M.}, \bibinfo{author}{Brom, P.C.},
+  \bibinfo{author}{Souza, J.P.}, \bibinfo{author}{Weigang, L.},
+  \bibinfo{author}{Oliveira, V.D.}, \bibinfo{author}{dos Reis, S.A.},
+  \bibinfo{author}{Salm, J.F.}, \bibinfo{author}{Freitas, V.}, et~al.,
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Collective Intelligence with Large Language Models
+  for the Review of Public Service Descriptions on Gov.br}}.
+\newblock \bibinfo{howpublished}{International Conference on Web Information
+  Systems and Technologies}.
+\newblock \URLprefix \url{https://doi.org/10.5220/0013831100003985},
+  \DOIprefix\doi{10.5220/0013831100003985}.
+%Type = Misc
+\bibitem[{Rodríguez and Jiménez-Crespo(2026)}]{incS104}
+\bibinfo{author}{Rodríguez, S.A.}, \bibinfo{author}{Jiménez-Crespo, M.A.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Machine translation for language access in
+  government settings: A comparative study of LLM-based, NMT-based, and human
+  translations of vital documents}}.
+\newblock \bibinfo{howpublished}{Digital Translation}.
+\newblock \URLprefix \url{https://doi.org/10.1075/dt.25018.rod},
+  \DOIprefix\doi{10.1075/dt.25018.rod}.
+%Type = Misc
+\bibitem[{Roopa et~al.(2026)Roopa, Amrutha, Bharath, Chandana and
+  Karthik}]{incS064}
+\bibinfo{author}{Roopa, D.E.}, \bibinfo{author}{Amrutha, M.},
+  \bibinfo{author}{Bharath, G.K.}, \bibinfo{author}{Chandana, V.},
+  \bibinfo{author}{Karthik, B.R.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{A Generative AI-Driven Legal Assistant for Women
+  Empowerment with Government Scheme Recommendation}}.
+\newblock \bibinfo{howpublished}{International Journal Of Scientific Research
+  In Engineering \& Technology}.
+\newblock \URLprefix \url{https://doi.org/10.59256/ijsreat.20260605020},
+  \DOIprefix\doi{10.59256/ijsreat.20260605020}.
+%Type = Misc
+\bibitem[{Runtal(2026)}]{incS105}
+\bibinfo{author}{Runtal, G.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Method for Evaluating the Effectiveness of Large
+  Language Models for Law Enforcement Purposes: Towards AI Standardization in
+  Public Administration}}.
+\newblock \URLprefix \url{https://doi.org/10.7256/2454-0706.2026.2.78407},
+  \DOIprefix\doi{10.7256/2454-0706.2026.2.78407}.
+%Type = Misc
+\bibitem[{Rustamov et~al.(2026)Rustamov, Pashayev, Jafarov, Aslanli, Mammadov,
+  Valizada and Rustamov}]{incS076}
+\bibinfo{author}{Rustamov, Z.}, \bibinfo{author}{Pashayev, M.A.},
+  \bibinfo{author}{Jafarov, S.}, \bibinfo{author}{Aslanli, U.},
+  \bibinfo{author}{Mammadov, A.}, \bibinfo{author}{Valizada, A.},
+  \bibinfo{author}{Rustamov, S.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Design and Development of a Controlled Multi-agent
+  Conversational System Using Large Language Models for Public Services: A Case
+  Study}}.
+\newblock \bibinfo{howpublished}{Journal of Advances in Information
+  Technology}.
+\newblock \URLprefix \url{https://doi.org/10.12720/jait.17.9.1716-1723},
+  \DOIprefix\doi{10.12720/jait.17.9.1716-1723}.
+%Type = Misc
+\bibitem[{Ryu et~al.(2025)Ryu, Woo and Lee}]{incS046}
+\bibinfo{author}{Ryu, J.}, \bibinfo{author}{Woo, Y.}, \bibinfo{author}{Lee,
+  K.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Implementation of RAG-LLM Based AI Agents for Public
+  Service Innovation: RAG System Architecture Analysis and A Cross-National
+  Case Study}}.
+\newblock \bibinfo{howpublished}{ACIS International Conference on Software
+  Engineering, Artificial Intelligence, Networking and Parallel/Distributed
+  Computing (SNPD)}.
+\newblock \URLprefix \url{https://doi.org/10.1109/snpd65828.2025.11252835},
+  \DOIprefix\doi{10.1109/snpd65828.2025.11252835}.
+%Type = Misc
+\bibitem[{Saavedra et~al.(2026)Saavedra, López, Nina, Gonzales, Galindo,
+  Ascuña, Colana, Cabe et~al.}]{incS103}
+\bibinfo{author}{Saavedra, M.O.R.}, \bibinfo{author}{López, J.M.B.},
+  \bibinfo{author}{Nina, W.Q.}, \bibinfo{author}{Gonzales, A.V.M.},
+  \bibinfo{author}{Galindo, I.C.}, \bibinfo{author}{Ascuña, L.M.C.},
+  \bibinfo{author}{Colana, A.S.S.}, \bibinfo{author}{Cabe, R.B.A.}, et~al.,
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Machine Learning and Generative AI in Administrative
+  Processes in Peru: Administrative Efficiency in the National Public Sector}}.
+\newblock \bibinfo{howpublished}{Informatics}.
+\newblock \URLprefix \url{https://doi.org/10.3390/informatics13030044},
+  \DOIprefix\doi{10.3390/informatics13030044}.
+%Type = Misc
+\bibitem[{Samson et~al.(2026)Samson, Gornishka, Lô, Asano and
+  Ghebreab}]{incS084}
+\bibinfo{author}{Samson, L.}, \bibinfo{author}{Gornishka, I.},
+  \bibinfo{author}{Lô, G.}, \bibinfo{author}{Asano, Y.M.},
+  \bibinfo{author}{Ghebreab, S.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{From Values to Benchmarks: Evaluating Large Language
+  Models for Governmental Use in Dutch}}.
+\newblock \bibinfo{howpublished}{Proceedings of the AAAI/ACM Conference on AI
+  Ethics and Society}.
+\newblock \URLprefix \url{https://doi.org/10.1609/aies.v9i4.43304},
+  \DOIprefix\doi{10.1609/aies.v9i4.43304}.
+%Type = Misc
+\bibitem[{Santos et~al.(2026)Santos, Correia, Betancourt, Cruz, Henriques,
+  Caldeira and Simões}]{incS098}
+\bibinfo{author}{Santos, J.}, \bibinfo{author}{Correia, R.},
+  \bibinfo{author}{Betancourt, J.}, \bibinfo{author}{Cruz, T.},
+  \bibinfo{author}{Henriques, J.}, \bibinfo{author}{Caldeira, F.},
+  \bibinfo{author}{Simões, P.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{LLM-Assisted Forensic and Compliance Auditing for
+  Public Sector Organizations}}.
+\newblock \bibinfo{howpublished}{European Conference on Cyber Warfare and
+  Security}.
+\newblock \URLprefix \url{https://doi.org/10.34190/eccws.25.1.4707},
+  \DOIprefix\doi{10.34190/eccws.25.1.4707}.
+%Type = Misc
+\bibitem[{Sayyidah et~al.(2026)Sayyidah, Lusa, Rizki, Ramlan and
+  Sensuse}]{incS080}
+\bibinfo{author}{Sayyidah, M.}, \bibinfo{author}{Lusa, S.},
+  \bibinfo{author}{Rizki, M.}, \bibinfo{author}{Ramlan, N.},
+  \bibinfo{author}{Sensuse, D.I.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Factors Influencing Generative AI Adoption in
+  Government: A Case Study in BPS-Statistics of Indonesia}}.
+\newblock \bibinfo{howpublished}{Jurnal Impresi Indonesia}.
+\newblock \URLprefix \url{https://doi.org/10.58344/jii.v5i4.7666},
+  \DOIprefix\doi{10.58344/jii.v5i4.7666}.
+%Type = Misc
+\bibitem[{Schmidt(2026)}]{bgShortLived}
+\bibinfo{author}{Schmidt, R.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Short-Lived LLMs, Long-Lived Decisions: the UAE and
+  the Challenge of Keeping Government AI Reliable as Findings Expire}}.
+\newblock \bibinfo{howpublished}{Preprints.org}.
+\newblock \URLprefix \url{https://doi.org/10.20944/preprints202611.2520.v1},
+  \DOIprefix\doi{10.20944/preprints202611.2520.v1}.
+%Type = Misc
+\bibitem[{Shaer et~al.(2025)Shaer, Subramani and Salem}]{incS038}
+\bibinfo{author}{Shaer, S.}, \bibinfo{author}{Subramani, K.},
+  \bibinfo{author}{Salem, F.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Exploring the Future of Public Sector Work:
+  Generative AI Adoption amongst Dubai Government Employees Exploring the
+  Future of Public Sector Work}}.
+\newblock \bibinfo{howpublished}{Indexed record}.
+\newblock \URLprefix \url{https://doi.org/10.2139/ssrn.5258102},
+  \DOIprefix\doi{10.2139/ssrn.5258102}.
+%Type = Misc
+\bibitem[{Shareef et~al.(2026)Shareef, Lal, Mahmud, Dwivedi, Alahmad and
+  Chae}]{incS078}
+\bibinfo{author}{Shareef, M.A.}, \bibinfo{author}{Lal, B.},
+  \bibinfo{author}{Mahmud, R.}, \bibinfo{author}{Dwivedi, Y.K.},
+  \bibinfo{author}{Alahmad, R.}, \bibinfo{author}{Chae, I.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Efficient management of present corrupted and
+  bureaucratic traffic system: Application of generative artificial
+  intelligence (GAI) in government service}}.
+\newblock \bibinfo{howpublished}{Local Economy The Journal of the Local Economy
+  Policy Unit}.
+\newblock \URLprefix \url{https://doi.org/10.1177/02690942261457137},
+  \DOIprefix\doi{10.1177/02690942261457137}.
+%Type = Misc
+\bibitem[{Siebenmann et~al.(2026)Siebenmann, SánchezVaquerizo, Arisona, Samp,
+  Gisler and Helbing}]{incS111}
+\bibinfo{author}{Siebenmann, M.}, \bibinfo{author}{SánchezVaquerizo, J.A.},
+  \bibinfo{author}{Arisona, S.M.}, \bibinfo{author}{Samp, K.},
+  \bibinfo{author}{Gisler, L.}, \bibinfo{author}{Helbing, D.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{OGD4All: A Framework for Accessible Interaction with
+  Geospatial Open Government Data Based on Large Language Models}}.
+\newblock \bibinfo{howpublished}{IEEE Conference on Artificial Intelligence
+  (CAI)}.
+\newblock \URLprefix \url{https://doi.org/10.1109/cai68641.2026.11536530},
+  \DOIprefix\doi{10.1109/cai68641.2026.11536530}.
+%Type = Misc
+\bibitem[{Silva et~al.(2026)Silva, Andrade, Fraga and dos
+  Santos~Brito}]{incS115}
+\bibinfo{author}{Silva, H.}, \bibinfo{author}{Andrade, E.},
+  \bibinfo{author}{Fraga, G.}, \bibinfo{author}{dos Santos~Brito, K.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Prompt engineering for generative AI in digital
+  government: Improving citizen complaints.}}
+\newblock \bibinfo{howpublished}{IFIP International Conference on Electronic
+  Government, Electronic Participation and Open Government (EGOV-CeDEM-ePart)}.
+\newblock \URLprefix \url{https://doi.org/10.59490/6a91ad072e0d84c290662a2d},
+  \DOIprefix\doi{10.59490/6a91ad072e0d84c290662a2d}.
+%Type = Misc
+\bibitem[{da~Silva et~al.(2025)da~Silva, Canedo, Marsicano, de~Moura, Franco,
+  Santana and da~Costa~Figueiredo}]{incS041}
+\bibinfo{author}{da~Silva, W.C.M.P.}, \bibinfo{author}{Canedo, E.D.},
+  \bibinfo{author}{Marsicano, G.}, \bibinfo{author}{de~Moura, H.G.},
+  \bibinfo{author}{Franco, P.E.D.}, \bibinfo{author}{Santana, G.G.N.},
+  \bibinfo{author}{da~Costa~Figueiredo, R.M.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Fast Track for Collaborative Solutions: A
+  Methodology for Public Service Design Workshops Supported by LLMs}}.
+\newblock \bibinfo{howpublished}{Annual International Conference on Digital
+  Government Research}.
+\newblock \URLprefix \url{https://doi.org/10.59490/dgo.2025.1061},
+  \DOIprefix\doi{10.59490/dgo.2025.1061}.
+%Type = Misc
+\bibitem[{Siougioudi and Stamati(2026)}]{incS073}
+\bibinfo{author}{Siougioudi, V.}, \bibinfo{author}{Stamati, T.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Bridging NASSS Domains and Resilience Pillars to
+  Mitigate LLM Risk in Digital Government}}.
+\newblock \bibinfo{howpublished}{Hawaii International Conference on System
+  Sciences (HICSS)}.
+\newblock \URLprefix \url{https://doi.org/10.24251/hicss.2026.287},
+  \DOIprefix\doi{10.24251/hicss.2026.287}.
+%Type = Misc
+\bibitem[{Sohi et~al.(2026)Sohi, Arshadi, Kim and Turesson}]{incS063}
+\bibinfo{author}{Sohi, N.M.}, \bibinfo{author}{Arshadi, H.},
+  \bibinfo{author}{Kim, H.M.}, \bibinfo{author}{Turesson, H.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{A Build-or-Buy AI Case in the Public Sector:
+  Augmenting a Canadian Asset-Mapping Platform with LLM and Ontology
+  Capabilities}}.
+\newblock \bibinfo{howpublished}{Indexed record}.
+\newblock \URLprefix \url{https://doi.org/10.2139/ssrn.7388458},
+  \DOIprefix\doi{10.2139/ssrn.7388458}.
+%Type = Misc
+\bibitem[{van Staalduine and Zuiderwijk(2025)}]{incS040}
+\bibinfo{author}{van Staalduine, N.}, \bibinfo{author}{Zuiderwijk, A.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Exploring the Viability of ChatGPT for Personal Data
+  Anonymization in Government: A Comprehensive Analysis of Possibilities,
+  Risks, and Ethical Implications}}.
+\newblock \bibinfo{howpublished}{Digital Government Research and Practice}.
+\newblock \URLprefix \url{https://doi.org/10.1145/3678264},
+  \DOIprefix\doi{10.1145/3678264}.
+%Type = Misc
+\bibitem[{Strand and Jansson(2026)}]{incS089}
+\bibinfo{author}{Strand, F.}, \bibinfo{author}{Jansson, J.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Generative AI and security considerations in
+  software development : Perceptions and mitigation of risks regarding security
+  among junior developers working in a Swedish government agency}}.
+\newblock \bibinfo{howpublished}{Dalarna University College Electronic
+  Archive}.
+\newblock \URLprefix \url{https://openalex.org/W7166405827}.
+%Type = Misc
+\bibitem[{Stübi(2026)}]{incS082}
+\bibinfo{author}{Stübi, M.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{From Readiness to Regulation: Practice-Oriented
+  Measures to Increase the Adoption of Generative AI in the Swiss Public
+  Administration}}.
+\newblock \bibinfo{howpublished}{Yearbook of Swiss Administrative Sciences}.
+\newblock \URLprefix \url{https://doi.org/10.5334/ssas.239},
+  \DOIprefix\doi{10.5334/ssas.239}.
+%Type = Misc
+\bibitem[{Sumriddetchkajorn(2025)}]{incS045}
+\bibinfo{author}{Sumriddetchkajorn, S.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Generative Artificial Intelligence-Augmented
+  Evaluation of Thailands Government Action Plans}}.
+\newblock \bibinfo{howpublished}{TechRxiv}.
+\newblock \URLprefix
+  \url{https://doi.org/10.36227/techrxiv.176160047.71283658/v2},
+  \DOIprefix\doi{10.36227/techrxiv.176160047.71283658/v2}.
+%Type = Misc
+\bibitem[{Suryadi and Ramli(2026)}]{incS108}
+\bibinfo{author}{Suryadi, F.A.}, \bibinfo{author}{Ramli, K.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Multi-Model LLM Coder with RAG for Indonesian
+  Government Web Content Injection Detection: An Ablation Study in an
+  On-Premise CSIRT Architecture}}.
+\newblock \bibinfo{howpublished}{Journal of Vocational Informatics and Computer
+  Education}.
+\newblock \URLprefix \url{https://doi.org/10.66053/voice.v4i1.449},
+  \DOIprefix\doi{10.66053/voice.v4i1.449}.
+%Type = Misc
+\bibitem[{Svärd and Seljan(2024)}]{incS016}
+\bibinfo{author}{Svärd, P.}, \bibinfo{author}{Seljan, S.},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{The Use of Language Models (LLMs) in the Public
+  Sector and The Impact on Public Records: A Case of Sweden and Croatia}}.
+\newblock \bibinfo{howpublished}{HAL}.
+\newblock \URLprefix \url{https://openalex.org/W4404704149}.
+%Type = Misc
+\bibitem[{de~Swart et~al.(2025)de~Swart, den Hengst and Chen}]{incS032}
+\bibinfo{author}{de~Swart, M.}, \bibinfo{author}{den Hengst, F.},
+  \bibinfo{author}{Chen, J.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Detecting Linguistic Bias in Government Documents
+  Using Large language Models}}.
+\newblock \bibinfo{howpublished}{International World Wide Web Conference
+  (WWW)}.
+\newblock \URLprefix \url{https://doi.org/10.1145/3696410.3714526},
+  \DOIprefix\doi{10.1145/3696410.3714526}.
+%Type = Misc
+\bibitem[{Syahidi et~al.(2025)Syahidi, Kiyokawa and Nuchitprasitchai}]{incS020}
+\bibinfo{author}{Syahidi, A.A.}, \bibinfo{author}{Kiyokawa, K.},
+  \bibinfo{author}{Nuchitprasitchai, S.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{A Fine-Tuned GPT-4-Based Question Answering System
+  for E-Government Services Using a Custom-Built Dataset}}.
+\newblock \bibinfo{howpublished}{IEEE Symposium on Computers \& Informatics
+  (ISCI)}.
+\newblock \URLprefix \url{https://doi.org/10.1109/isci65687.2025.11166787},
+  \DOIprefix\doi{10.1109/isci65687.2025.11166787}.
+%Type = Misc
+\bibitem[{jie teng et~al.(2025)jie teng, He and Hu}]{incS021}
+\bibinfo{author}{jie teng}, \bibinfo{author}{He, H.}, \bibinfo{author}{Hu, G.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{A fine-grained sentiment recognition method for
+  online Government-Public interaction texts based on large language models}}.
+\newblock \bibinfo{howpublished}{International Conference on Artificial
+  Intelligence and Machine Learning Research (CAIMLR)}.
+\newblock \URLprefix \url{https://doi.org/10.1117/12.3058735},
+  \DOIprefix\doi{10.1117/12.3058735}.
+%Type = Misc
+\bibitem[{Teng et~al.(2025)Teng, He, Sun, Li and Hu}]{incS022}
+\bibinfo{author}{Teng, J.}, \bibinfo{author}{He, H.}, \bibinfo{author}{Sun,
+  Y.}, \bibinfo{author}{Li, T.}, \bibinfo{author}{Hu, G.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Advancing Social Governance through AI: A Large
+  Language Model Approach to Government Response Analysis}}.
+\newblock \bibinfo{howpublished}{International Joint Conference on Neural
+  Networks (IJCNN)}.
+\newblock \URLprefix \url{https://doi.org/10.1109/ijcnn64981.2025.11228800},
+  \DOIprefix\doi{10.1109/ijcnn64981.2025.11228800}.
+%Type = Misc
+\bibitem[{Termignon et~al.(2026)Termignon, Zilinskas, Pélissier, Barrot,
+  Chesnais and Gavoty}]{incS132}
+\bibinfo{author}{Termignon, L.}, \bibinfo{author}{Zilinskas, S.},
+  \bibinfo{author}{Pélissier, H.}, \bibinfo{author}{Barrot, A.},
+  \bibinfo{author}{Chesnais, N.}, \bibinfo{author}{Gavoty, E.},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{compar:IA: The French Government's LLM arena to
+  collect French-language human prompts and preference data}}.
+\newblock \bibinfo{howpublished}{arXiv}.
+\newblock \URLprefix \url{https://doi.org/10.48550/arxiv.2602.06669},
+  \DOIprefix\doi{10.48550/arxiv.2602.06669}.
+%Type = Misc
+\bibitem[{Tian and Lv(2026)}]{incS065}
+\bibinfo{author}{Tian, W.}, \bibinfo{author}{Lv, J.Y.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{A framework for automating standard operating
+  procedures in government services based on large language models}}.
+\newblock \bibinfo{howpublished}{International Conference on Computer
+  Application and Information Security}.
+\newblock \URLprefix \url{https://doi.org/10.1117/12.3110630},
+  \DOIprefix\doi{10.1117/12.3110630}.
+%Type = Misc
+\bibitem[{Tovkun(2025)}]{incS024}
+\bibinfo{author}{Tovkun, Y.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Application of generative artificial intelligence
+  models for cyber threat modelling in e-government systems}}.
+\newblock \bibinfo{howpublished}{Information Technology and Computer
+  Engineering}.
+\newblock \URLprefix \url{https://doi.org/10.31649/vitce/3.2025.164},
+  \DOIprefix\doi{10.31649/vitce/3.2025.164}.
+%Type = Misc
+\bibitem[{Trust et~al.(2024)Trust, Omala and Minghim}]{incS004}
+\bibinfo{author}{Trust, P.}, \bibinfo{author}{Omala, K.},
+  \bibinfo{author}{Minghim, R.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{Augmenting Large Language Models for Enhanced
+  Interaction with Government Data Repositories}}.
+\newblock \bibinfo{howpublished}{Research Square}.
+\newblock \URLprefix \url{https://doi.org/10.21203/rs.3.rs-3897706/v1},
+  \DOIprefix\doi{10.21203/rs.3.rs-3897706/v1}.
+%Type = Misc
+\bibitem[{{UAE Artificial Intelligence, Digital Economy and Remote Work
+  Applications Office}(2024)}]{uaecharter}
+\bibinfo{author}{{UAE Artificial Intelligence, Digital Economy and Remote Work
+  Applications Office}}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{The UAE Charter for the Development and Use of
+  Artificial Intelligence}}.
+\newblock \URLprefix
+  \url{https://ai.gov.ae/wp-content/uploads/2024/07/UAEAI-Methaq-EN2-3.pdf}.
+  \bibinfo{note}{accessed 11 December 2026}.
+%Type = Misc
+\bibitem[{{UAE Artificial Intelligence Office}(2018)}]{uaeaistrategy}
+\bibinfo{author}{{UAE Artificial Intelligence Office}}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{{UAE National Strategy for Artificial Intelligence
+  2031}}.
+\newblock \bibinfo{howpublished}{Official web page}.
+\newblock \URLprefix \url{https://ai.gov.ae/strategy/}. \bibinfo{note}{accessed
+  11 December 2026}.
+%Type = Misc
+\bibitem[{{UAE Artificial Intelligence Office}(2022)}]{uaeethics}
+\bibinfo{author}{{UAE Artificial Intelligence Office}}, \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{{AI Ethics: Principles and Guidelines}}.
+\newblock \bibinfo{howpublished}{PDF, December 2022}.
+\newblock \URLprefix
+  \url{https://ai.gov.ae/wp-content/uploads/2023/03/MOCAI-AI-Ethics-EN-1.pdf}.
+  \bibinfo{note}{accessed 11 December 2026}.
+%Type = Misc
+\bibitem[{{UAE Design System}(2026)}]{uaedesignai}
+\bibinfo{author}{{UAE Design System}}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Using AI}}.
+\newblock \URLprefix \url{https://designsystem.gov.ae/resources/using-ai}.
+  \bibinfo{note}{accessed 11 December 2026}.
+%Type = Misc
+\bibitem[{{UAE Government}(2026)}]{uaegovpolicies}
+\bibinfo{author}{{UAE Government}}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Artificial intelligence in government policies}}.
+\newblock \bibinfo{howpublished}{The Official Platform of the UAE Government
+  (u.ae)}.
+\newblock \URLprefix
+  \url{https://u.ae/en/about-the-uae/digital-uae/digital-technology/artificial-intelligence/artificial-intelligence-in-government-policies}.
+  \bibinfo{note}{accessed 11 December 2026}.
+%Type = Misc
+\bibitem[{Vandrovec et~al.(2025)Vandrovec, Kruger, Birr, Mazzara, Mossy,
+  Himmel, Barnhart and Senger}]{incS059}
+\bibinfo{author}{Vandrovec, B.}, \bibinfo{author}{Kruger, J.},
+  \bibinfo{author}{Birr, C.}, \bibinfo{author}{Mazzara, M.},
+  \bibinfo{author}{Mossy, G.}, \bibinfo{author}{Himmel, M.},
+  \bibinfo{author}{Barnhart, J.}, \bibinfo{author}{Senger, J.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Revolutionizing Government Efficiency: Harnessing
+  Commercial Off-the-Shelf Generative Artificial Intelligence Solutions for
+  Enhanced Services and Decision-Making}}.
+\newblock \bibinfo{howpublished}{SAE technical papers on CD-ROM/SAE technical
+  paper series}.
+\newblock \URLprefix \url{https://doi.org/10.4271/2025-01-0487},
+  \DOIprefix\doi{10.4271/2025-01-0487}.
+%Type = Misc
+\bibitem[{Wang(2026)}]{incS118}
+\bibinfo{author}{Wang, Q.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Research on the Adaptability Evaluation System of
+  Large Language Models Based on Transportation Government Service Hotline
+  Data}}.
+\newblock \bibinfo{howpublished}{Procedia Computer Science}.
+\newblock \URLprefix \url{https://doi.org/10.1016/j.procs.2026.09.053},
+  \DOIprefix\doi{10.1016/j.procs.2026.09.053}.
+%Type = Misc
+\bibitem[{Wen and He(2025)}]{incS058}
+\bibinfo{author}{Wen, H.}, \bibinfo{author}{He, M.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Research on Intelligent Monitoring of E-Government
+  Using LLM, RAG, and Hybrid Retrieval Technologies}}.
+\newblock \bibinfo{howpublished}{Tehnicki vjesnik - Technical Gazette}.
+\newblock \URLprefix \url{https://doi.org/10.17559/tv-20250705002797},
+  \DOIprefix\doi{10.17559/tv-20250705002797}.
+%Type = Misc
+\bibitem[{Willems et~al.(2025)Willems, Özkes, Soliman, Wiedemann, Hohensinn
+  and Vanderelst}]{incS029}
+\bibinfo{author}{Willems, J.}, \bibinfo{author}{Özkes, A.},
+  \bibinfo{author}{Soliman, M.}, \bibinfo{author}{Wiedemann, F.},
+  \bibinfo{author}{Hohensinn, L.}, \bibinfo{author}{Vanderelst, D.F.},
+  \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Clarifying Public Sector Ethics: Neutralization of
+  Police Violence by Citizens and Generative AI}}.
+\newblock \bibinfo{howpublished}{Academy of Management Proceedings}.
+\newblock \URLprefix \url{https://doi.org/10.5465/amproc.2025.10919abstract},
+  \DOIprefix\doi{10.5465/amproc.2025.10919abstract}.
+%Type = Article
+\bibitem[{Wirtz et~al.(2019)Wirtz, Weyerer and Geyer}]{wirtz2019}
+\bibinfo{author}{Wirtz, B.W.}, \bibinfo{author}{Weyerer, J.C.},
+  \bibinfo{author}{Geyer, C.}, \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Artificial intelligence and the public
+  sector---applications and challenges}.
+\newblock \bibinfo{journal}{International Journal of Public Administration}
+  \bibinfo{volume}{42}, \bibinfo{pages}{596--615}.
+\newblock \DOIprefix\doi{10.1080/01900692.2018.1498103}.
+%Type = Misc
+\bibitem[{Xu and Li(2026)}]{incS117}
+\bibinfo{author}{Xu, Y.}, \bibinfo{author}{Li, Y.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{Research on a China-Laos Government Service System
+  Based on Large Language Models}}.
+\newblock \bibinfo{howpublished}{International Conference on Smart System
+  Design, Application and Mechatronics}.
+\newblock \URLprefix \url{https://doi.org/10.5220/0015107300005244},
+  \DOIprefix\doi{10.5220/0015107300005244}.
+%Type = Misc
+\bibitem[{Yadava et~al.(2025)Yadava, Gadam and Chilukala}]{incS033}
+\bibinfo{author}{Yadava, A.}, \bibinfo{author}{Gadam, H.},
+  \bibinfo{author}{Chilukala, R.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{ENHANCING FISCAL ACCOUNTABILITY AND AUDITABILITY: A
+  FRAMEWORK FOR DEPLOYING GENERATIVE AI PROCESS AGENTS IN PUBLIC SECTOR
+  FINANCIAL ERPS}}.
+\newblock \bibinfo{howpublished}{Lex localis - Journal of Local
+  Self-Government}.
+\newblock \URLprefix \url{https://doi.org/10.52152/gqhkcq85},
+  \DOIprefix\doi{10.52152/gqhkcq85}.
+%Type = Misc
+\bibitem[{Yang and Wang(2023)}]{incS002}
+\bibinfo{author}{Yang, L.}, \bibinfo{author}{Wang, J.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{{Factors influencing initial public acceptance of
+  integrating the ChatGPT-type model with government services}}.
+\newblock \bibinfo{howpublished}{Kybernetes}.
+\newblock \URLprefix \url{https://doi.org/10.1108/k-06-2023-1011},
+  \DOIprefix\doi{10.1108/k-06-2023-1011}.
+%Type = Misc
+\bibitem[{Yang et~al.(2026a)Yang, Abudukadeer, Zhang, Li and Fang}]{incS124}
+\bibinfo{author}{Yang, Z.}, \bibinfo{author}{Abudukadeer, M.},
+  \bibinfo{author}{Zhang, X.}, \bibinfo{author}{Li, Y.}, \bibinfo{author}{Fang,
+  G.}, \bibinfo{year}{2026}a.
+\newblock \bibinfo{title}{{The Impact of Public Perception of
+  Government-Oriented Large Language Model Embedding on Satisfaction With
+  Government Services: The Mediating Role of Administrative Burden and the
+  Moderating Role of Digital Literacy}}.
+\newblock \bibinfo{howpublished}{SAGE Open}.
+\newblock \URLprefix \url{https://doi.org/10.1177/21582440261503138},
+  \DOIprefix\doi{10.1177/21582440261503138}.
+%Type = Misc
+\bibitem[{Yang et~al.(2026b)Yang, Shui, Lu and Suo}]{incS067}
+\bibinfo{author}{Yang, Z.}, \bibinfo{author}{Shui, J.}, \bibinfo{author}{Lu,
+  J.}, \bibinfo{author}{Suo, S.}, \bibinfo{year}{2026}b.
+\newblock \bibinfo{title}{{An intelligent government affairs consultation
+  system based on a government-domain large language model}}.
+\newblock \bibinfo{howpublished}{IET conference proceedings.}
+\newblock \URLprefix \url{https://doi.org/10.1049/icp.2026.3179},
+  \DOIprefix\doi{10.1049/icp.2026.3179}.
+%Type = Misc
+\bibitem[{Yun et~al.(2024)Yun, Yun and Xue}]{incS010}
+\bibinfo{author}{Yun, L.}, \bibinfo{author}{Yun, S.}, \bibinfo{author}{Xue,
+  H.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{Improving citizen-government interactions with
+  generative artificial intelligence: Novel human-computer interaction
+  strategies for policy understanding through large language models}}.
+\newblock \bibinfo{howpublished}{PLoS ONE}.
+\newblock \URLprefix \url{https://doi.org/10.1371/journal.pone.0311410},
+  \DOIprefix\doi{10.1371/journal.pone.0311410}.
+%Type = Misc
+\bibitem[{Zheng et~al.(2025)Zheng, Miao, Yi, Zhuo, Wen and Huang}]{incS057}
+\bibinfo{author}{Zheng, X.}, \bibinfo{author}{Miao, F.}, \bibinfo{author}{Yi,
+  F.}, \bibinfo{author}{Zhuo, J.}, \bibinfo{author}{Wen, B.},
+  \bibinfo{author}{Huang, R.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{Research on Automatic Government Data Cataloging
+  System Based on Data Architecture and Local Large Language Model: A Case
+  Study of Suining City}}.
+\newblock \bibinfo{howpublished}{International Conference on Artificial
+  Intelligence and Big Data (ICAIBD)}.
+\newblock \URLprefix \url{https://doi.org/10.1109/icaibd64986.2025.11082084},
+  \DOIprefix\doi{10.1109/icaibd64986.2025.11082084}.
+%Type = Article
+\bibitem[{Zuiderwijk et~al.(2021)Zuiderwijk, Chen and Salem}]{zuiderwijk2021}
+\bibinfo{author}{Zuiderwijk, A.}, \bibinfo{author}{Chen, Y.C.},
+  \bibinfo{author}{Salem, F.}, \bibinfo{year}{2021}.
+\newblock \bibinfo{title}{Implications of the use of artificial intelligence in
+  public governance: A systematic literature review and a research agenda}.
+\newblock \bibinfo{journal}{Government Information Quarterly}
+  \bibinfo{volume}{38}, \bibinfo{pages}{101577}.
+\newblock \DOIprefix\doi{10.1016/j.giq.2021.101577}.
+
+\end{thebibliography}

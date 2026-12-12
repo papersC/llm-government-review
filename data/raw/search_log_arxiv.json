@@ -1,0 +1,10 @@
+{
+  "run_utc": "2026-12-11T03:57:42.025538+00:00",
+  "sources": {
+    "arXiv": {
+      "endpoint": "https://export.arxiv.org/api/query",
+      "search_query": "(ti:\"large language model\" OR ti:\"large language models\" OR ti:LLM OR ti:LLMs OR ti:\"generative AI\" OR ti:ChatGPT OR ti:\"GPT-4\") AND (ti:government OR ti:\"public sector\" OR ti:\"public administration\" OR ti:\"e-government\" OR ti:\"public service\" OR ti:\"public services\")",
+      "n": 178
+    }
+  }
+}

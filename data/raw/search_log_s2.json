@@ -1,0 +1,21 @@
+{
+  "run_utc": "2026-12-11T03:55:22.755163Z",
+  "sources": {
+    "openalex": {
+      "error": "'results'"
+    },
+    "arxiv": {
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    },
+    "crossref": {
+      "error": "list indices must be integers or slices, not str"
+    },
+    "SemanticScholar": {
+      "endpoint": "/graph/v1/paper/search/bulk",
+      "query": "(\"large language model\" | \"large language models\" | LLM | LLMs | \"generative AI\" | \"generative artificial intelligence\" | ChatGPT | GPT-4) + (government | \"public sector\" | \"public administration\" | \"e-government\" | \"public service\" | \"public services\")",
+      "year": "2020-2026",
+      "n_retrieved": 2801,
+      "total_reported": 2801
+    }
+  }
+}

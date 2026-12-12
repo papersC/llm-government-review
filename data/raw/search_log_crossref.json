@@ -1,0 +1,21 @@
+{
+  "run_utc": "2026-12-11T04:01:11.265419+00:00",
+  "sources": {
+    "Crossref": {
+      "endpoint": "https://api.crossref.org/works",
+      "param": "query.bibliographic, sort=relevance, offset paging, first 1000 per query",
+      "queries": [
+        "large language model government",
+        "large language models public sector",
+        "generative AI government",
+        "generative AI public sector",
+        "ChatGPT government",
+        "ChatGPT public administration",
+        "LLM public administration",
+        "generative artificial intelligence public services"
+      ],
+      "filter": "from-pub-date:2020-01-01,until-pub-date:2026-12-31",
+      "n": 8000
+    }
+  }
+}

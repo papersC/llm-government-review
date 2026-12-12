@@ -1,0 +1,18 @@
+{
+  "assessed_for_eligibility": 244,
+  "eligibility_excluded": {
+    "F2_no_empirical_or_design_evaluation_reported": 68,
+    "F3_secondary_or_agenda_paper_identified_at_eligibility": 3,
+    "F1_conceptual_or_opinion_no_empirical_component": 2
+  },
+  "candidates_after_rules": 171,
+  "manual_excluded": {
+    "G1_not_LLM_or_genai_use_in_government": 20,
+    "G2_conceptual_or_proposal_no_empirical_or_evaluation": 11,
+    "G3_non_research_item": 5,
+    "G4_secondary_study": 2,
+    "G5_duplicate_record": 1
+  },
+  "manual_excluded_n": 39,
+  "included": 132
+}

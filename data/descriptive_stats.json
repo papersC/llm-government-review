@@ -1,0 +1,126 @@
+{
+ "N": 132,
+ "use_cases": {
+  "document_processing": 66,
+  "internal_productivity": 55,
+  "citizen_services_chatbots": 48,
+  "legal_regulatory": 28,
+  "policy_analysis_drafting": 22,
+  "procurement_finance_tax": 20,
+  "open_data_statistics": 13,
+  "urban_transport_infra": 10,
+  "public_safety_emergency": 6,
+  "health_social_services": 6
+ },
+ "use_cases_unspec": 8,
+ "deployment": {
+  "commercial_api_cloud": 59,
+  "RAG": 21,
+  "agents_tools": 19,
+  "fine_tuning": 19,
+  "prompting_only": 15,
+  "open_weight_onprem": 12
+ },
+ "deployment_unspec": 39,
+ "method": {
+  "design_science_system": 94,
+  "experiment_benchmark": 79,
+  "case_study": 31,
+  "survey_quant": 28,
+  "qualitative_interview": 19,
+  "document_policy_analysis": 4
+ },
+ "method_unspec": 3,
+ "risks": {
+  "accountability_transparency": 57,
+  "hallucination_accuracy": 38,
+  "skills_workforce": 31,
+  "privacy_security": 29,
+  "trust_legitimacy": 24,
+  "procurement_vendor": 24,
+  "bias_fairness": 13,
+  "human_oversight": 6
+ },
+ "risks_unspec": 20,
+ "languages": {
+  "Low-resource/other": 8,
+  "Indonesian/Malay": 6,
+  "Chinese": 5,
+  "Spanish/Portuguese": 5,
+  "German": 4,
+  "Indic": 1,
+  "Japanese": 1,
+  "Korean": 1
+ },
+ "languages_unspec": 102,
+ "year": {
+  "2023": 2,
+  "2024": 17,
+  "2025": 43,
+  "2026": 70
+ },
+ "region": {
+  "Asia-Pacific": 53,
+  "Europe": 33,
+  "Latin America": 11,
+  "Not determinable": 9,
+  "North America": 8,
+  "GCC": 7,
+  "Multi-region": 6,
+  "Other": 3,
+  "Africa": 2
+ },
+ "appraisal": {
+  "low": 47,
+  "moderate": 46,
+  "high": 39
+ },
+ "pub_type": {
+  "peer-reviewed/other": 123,
+  "preprint": 9
+ },
+ "mean_score": 2.88,
+ "Q1_aim": 104,
+ "Q2_design": 84,
+ "Q3_sample": 13,
+ "Q4_results": 115,
+ "Q5_limits": 64,
+ "gcc_titles": [
+  [
+   "S014",
+   "Navigating the integration of ChatGPT in UAE\u2019s government sector: challenges and opportunities",
+   2024
+  ],
+  [
+   "S038",
+   "Exploring the Future of Public Sector Work: Generative AI Adoption amongst Dubai Government Employees Exploring the Future of Public Sector Work",
+   2025
+  ],
+  [
+   "S070",
+   "Assessing employees' readiness for AI: the case of ChatGPT in the Dubai Government",
+   2026
+  ],
+  [
+   "S071",
+   "Assessing the Fusion of ChatGPT into Employee Retention: Effectiveness and Limitations in the Omani Public Sector",
+   2026
+  ],
+  [
+   "S106",
+   "Mikyas: Audit-First Evaluation of Large Language Models for UAE Government Data Classification",
+   2026
+  ],
+  [
+   "S122",
+   "Sustainable and Inclusive AI Governance in Municipal Self-Service Systems: Ethical, Smart-Government, and Generative AI Perspectives",
+   2026
+  ],
+  [
+   "S129",
+   "What are the challenges facing the use of ChatGPT in the Bahrain public sector?",
+   2026
+  ]
+ ],
+ "arabic": []
+}

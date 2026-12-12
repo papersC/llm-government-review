@@ -1,0 +1,10 @@
+{
+  "run_utc": "2026-12-11T03:58:35.794795+00:00",
+  "sources": {
+    "OpenAlex": {
+      "endpoint": "https://api.openalex.org/works",
+      "filter": "title.search:(\"large language model\" OR \"large language models\" OR LLM OR LLMs OR \"generative AI\" OR \"generative artificial intelligence\" OR ChatGPT OR GPT-4),title.search:(\"government\" OR \"public sector\" OR \"public administration\" OR \"e-government\" OR \"public service\" OR \"public services\"),from_publication_date:2020-01-01,to_publication_date:2026-12-31",
+      "n": 444
+    }
+  }
+}

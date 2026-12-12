@@ -1,0 +1,22 @@
+{
+  "identified_by_source": {
+    "Crossref": 20000,
+    "OpenAlex": 444,
+    "SemanticScholar": 2801,
+    "arXiv": 178
+  },
+  "identified_total": 23423,
+  "removed_by_automation_title_rule_or_year": 22006,
+  "duplicates_removed": 981,
+  "screened_title_abstract": 436,
+  "ta_reasons": {
+    "": 244,
+    "E2_no_abstract": 69,
+    "E5_no_government_use_context": 50,
+    "E4_secondary_study": 26,
+    "E3_non_english": 17,
+    "E1_non_research_item": 15,
+    "E7_education_domain": 11,
+    "E6_ai_regulation_not_government_use": 4
+  }
+}
